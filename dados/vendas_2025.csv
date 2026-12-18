@@ -1,0 +1,1501 @@
+pedido;data;regiao;estado;vendedor;canal;categoria;produto;quantidade;preco_unitario;desconto;custo_unitario
+PED-00001;2025-01-01;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00002;2025-01-01;Nordeste;CE;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00003;2025-01-01;Norte;PA;Isabela Costa;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00004;2025-01-01;Sul;PR;Elisa Prado;E-commerce;Acessórios;Mochila Notebook;1;219.0;0.05;95.0
+PED-00005;2025-01-01;Sudeste;RJ;Carla Mendes;Televendas;Informática;"Monitor 27""";1;1499.0;0.15;980.0
+PED-00006;2025-01-02;Norte;TO;Isabela Costa;Loja Física;Móveis;Estante Modular;1;649.0;0.1;380.0
+PED-00007;2025-01-02;Sudeste;ES;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00008;2025-01-02;Sul;SC;Diego Rocha;Televendas;Eletrodomésticos;Air Fryer 5L;1;459.0;0.0;270.0
+PED-00009;2025-01-02;Sudeste;SP;Bruno Lima;Loja Física;Acessórios;Mouse sem Fio;4;149.0;0.05;62.0
+PED-00010;2025-01-02;Nordeste;BA;Felipe Araújo;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00011;2025-01-02;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00012;2025-01-03;Nordeste;BA;Gabriela Nunes;E-commerce;Acessórios;Mouse sem Fio;8;149.0;0.0;62.0
+PED-00013;2025-01-03;Sudeste;MG;Bruno Lima;E-commerce;Acessórios;Carregador Turbo;9;129.0;0.0;48.0
+PED-00014;2025-01-03;Nordeste;CE;Felipe Araújo;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00015;2025-01-03;Sudeste;ES;Bruno Lima;Televendas;Informática;Teclado Mecânico;1;389.0;0.05;210.0
+PED-00016;2025-01-04;Nordeste;MA;Felipe Araújo;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00017;2025-01-04;Sudeste;RJ;Bruno Lima;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00018;2025-01-04;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.1;520.0
+PED-00019;2025-01-05;Centro-Oeste;MT;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;10;129.0;0.05;48.0
+PED-00020;2025-01-05;Sudeste;SP;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;6;219.0;0.0;95.0
+PED-00021;2025-01-06;Nordeste;PE;Felipe Araújo;Televendas;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00022;2025-01-06;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.05;520.0
+PED-00023;2025-01-06;Sul;RS;Elisa Prado;Televendas;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00024;2025-01-07;Sudeste;RJ;Bruno Lima;E-commerce;Informática;Teclado Mecânico;4;389.0;0.05;210.0
+PED-00025;2025-01-07;Nordeste;PE;Gabriela Nunes;Loja Física;Móveis;Cadeira Ergonômica;2;1290.0;0.05;760.0
+PED-00026;2025-01-08;Sudeste;RJ;Carla Mendes;Loja Física;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00027;2025-01-08;Nordeste;MA;Felipe Araújo;Televendas;Acessórios;Carregador Turbo;2;129.0;0.1;48.0
+PED-00028;2025-01-08;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mouse sem Fio;1;149.0;0.1;62.0
+PED-00029;2025-01-08;Sul;RS;Elisa Prado;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00030;2025-01-09;Norte;PA;Isabela Costa;Loja Física;Acessórios;Mouse sem Fio;5;149.0;0.05;62.0
+PED-00031;2025-01-09;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00032;2025-01-09;Sudeste;SP;Bruno Lima;Televendas;Acessórios;Carregador Turbo;8;129.0;0.15;48.0
+PED-00033;2025-01-10;Centro-Oeste;MS;Henrique Alves;Televendas;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-00034;2025-01-11;Sul;SC;Diego Rocha;Loja Física;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00035;2025-01-11;Sul;PR;Elisa Prado;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00036;2025-01-11;Sudeste;SP;Ana Souza;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-00037;2025-01-11;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-00038;2025-01-12;Sul;PR;Elisa Prado;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00039;2025-01-12;Sul;RS;Diego Rocha;Televendas;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-00040;2025-01-12;Sudeste;RJ;Bruno Lima;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-00041;2025-01-12;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.1;140.0
+PED-00042;2025-01-13;Sudeste;RJ;Ana Souza;E-commerce;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-00043;2025-01-13;Norte;AM;Isabela Costa;E-commerce;Informática;Teclado Mecânico;4;389.0;0.05;210.0
+PED-00044;2025-01-13;Norte;PA;Isabela Costa;Loja Física;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00045;2025-01-13;Centro-Oeste;GO;Henrique Alves;Televendas;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-00046;2025-01-13;Norte;PA;Isabela Costa;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.15;270.0
+PED-00047;2025-01-13;Sudeste;MG;Bruno Lima;Loja Física;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-00048;2025-01-13;Sul;PR;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.15;140.0
+PED-00049;2025-01-13;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00050;2025-01-13;Nordeste;PE;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00051;2025-01-14;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00052;2025-01-14;Centro-Oeste;DF;Henrique Alves;Televendas;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-00053;2025-01-14;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00054;2025-01-15;Centro-Oeste;MS;Henrique Alves;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00055;2025-01-15;Sudeste;RJ;Bruno Lima;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.1;270.0
+PED-00056;2025-01-15;Sudeste;ES;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;4;219.0;0.15;95.0
+PED-00057;2025-01-15;Norte;TO;Isabela Costa;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00058;2025-01-16;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00059;2025-01-16;Sudeste;SP;Ana Souza;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00060;2025-01-16;Sul;RS;Elisa Prado;Televendas;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00061;2025-01-16;Nordeste;MA;Gabriela Nunes;E-commerce;Acessórios;Mouse sem Fio;8;149.0;0.1;62.0
+PED-00062;2025-01-16;Norte;PA;Isabela Costa;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00063;2025-01-17;Centro-Oeste;GO;Henrique Alves;Televendas;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00064;2025-01-17;Sudeste;RJ;Bruno Lima;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.15;4300.0
+PED-00065;2025-01-17;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-00066;2025-01-18;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00067;2025-01-18;Sudeste;ES;Carla Mendes;E-commerce;Móveis;Estante Modular;1;649.0;0.0;380.0
+PED-00068;2025-01-18;Sudeste;RJ;Ana Souza;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-00069;2025-01-18;Sudeste;ES;Bruno Lima;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00070;2025-01-18;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00071;2025-01-20;Norte;AM;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;6;299.0;0.05;140.0
+PED-00072;2025-01-20;Sudeste;ES;Ana Souza;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00073;2025-01-20;Sudeste;MG;Bruno Lima;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-00074;2025-01-20;Sudeste;RJ;Ana Souza;Televendas;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00075;2025-01-20;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.1;140.0
+PED-00076;2025-01-20;Norte;TO;Isabela Costa;E-commerce;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00077;2025-01-21;Sul;PR;Diego Rocha;Loja Física;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00078;2025-01-21;Sudeste;RJ;Ana Souza;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.15;4300.0
+PED-00079;2025-01-21;Sudeste;MG;Carla Mendes;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-00080;2025-01-21;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00081;2025-01-21;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00082;2025-01-22;Sudeste;RJ;Carla Mendes;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.1;520.0
+PED-00083;2025-01-22;Norte;TO;Isabela Costa;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00084;2025-01-22;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00085;2025-01-22;Sul;SC;Elisa Prado;Televendas;Acessórios;Mochila Notebook;5;219.0;0.0;95.0
+PED-00086;2025-01-23;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-00087;2025-01-23;Sudeste;ES;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;2;219.0;0.05;95.0
+PED-00088;2025-01-23;Sudeste;MG;Bruno Lima;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00089;2025-01-24;Sul;RS;Diego Rocha;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.0;95.0
+PED-00090;2025-01-24;Sudeste;SP;Ana Souza;Televendas;Acessórios;Mochila Notebook;7;219.0;0.05;95.0
+PED-00091;2025-01-25;Sudeste;RJ;Ana Souza;Televendas;Acessórios;Mouse sem Fio;10;149.0;0.1;62.0
+PED-00092;2025-01-25;Sudeste;MG;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;4;299.0;0.15;140.0
+PED-00093;2025-01-25;Sudeste;RJ;Ana Souza;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00094;2025-01-25;Sudeste;MG;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00095;2025-01-25;Centro-Oeste;GO;Henrique Alves;E-commerce;Acessórios;Mouse sem Fio;8;149.0;0.05;62.0
+PED-00096;2025-01-25;Sudeste;ES;Carla Mendes;Televendas;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00097;2025-01-25;Sul;SC;Elisa Prado;Loja Física;Móveis;Cadeira Ergonômica;1;1290.0;0.1;760.0
+PED-00098;2025-01-26;Sul;PR;Elisa Prado;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00099;2025-01-27;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00100;2025-01-27;Nordeste;MA;Felipe Araújo;E-commerce;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00101;2025-01-27;Centro-Oeste;MS;Henrique Alves;Loja Física;Acessórios;Mochila Notebook;6;219.0;0.0;95.0
+PED-00102;2025-01-28;Sudeste;ES;Carla Mendes;E-commerce;Informática;Teclado Mecânico;2;389.0;0.1;210.0
+PED-00103;2025-01-28;Sudeste;ES;Carla Mendes;Televendas;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00104;2025-01-28;Norte;TO;Isabela Costa;E-commerce;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-00105;2025-01-29;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00106;2025-01-29;Sul;PR;Diego Rocha;Loja Física;Acessórios;Mouse sem Fio;4;149.0;0.05;62.0
+PED-00107;2025-01-29;Nordeste;BA;Gabriela Nunes;Loja Física;Acessórios;Mochila Notebook;2;219.0;0.0;95.0
+PED-00108;2025-01-30;Sudeste;SP;Ana Souza;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-00109;2025-01-30;Sudeste;MG;Carla Mendes;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.15;4300.0
+PED-00110;2025-01-30;Nordeste;CE;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00111;2025-01-30;Sul;RS;Diego Rocha;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00112;2025-01-31;Nordeste;MA;Gabriela Nunes;E-commerce;Acessórios;Mouse sem Fio;4;149.0;0.0;62.0
+PED-00113;2025-01-31;Sul;RS;Diego Rocha;Loja Física;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-00114;2025-02-01;Sul;SC;Diego Rocha;Loja Física;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00115;2025-02-01;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00116;2025-02-01;Sudeste;ES;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.0;270.0
+PED-00117;2025-02-01;Centro-Oeste;MT;Henrique Alves;Televendas;Eletrônicos;Fone Bluetooth;2;299.0;0.1;140.0
+PED-00118;2025-02-01;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Estante Modular;1;649.0;0.15;380.0
+PED-00119;2025-02-02;Sudeste;ES;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-00120;2025-02-03;Centro-Oeste;MT;Henrique Alves;E-commerce;Acessórios;Mochila Notebook;8;219.0;0.05;95.0
+PED-00121;2025-02-03;Centro-Oeste;DF;Henrique Alves;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00122;2025-02-03;Sudeste;MG;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00123;2025-02-04;Nordeste;CE;Felipe Araújo;Loja Física;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00124;2025-02-04;Nordeste;CE;Felipe Araújo;Loja Física;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-00125;2025-02-04;Sul;RS;Diego Rocha;E-commerce;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00126;2025-02-05;Sudeste;RJ;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00127;2025-02-06;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00128;2025-02-06;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00129;2025-02-06;Sudeste;ES;Bruno Lima;E-commerce;Informática;Teclado Mecânico;5;389.0;0.15;210.0
+PED-00130;2025-02-07;Nordeste;MA;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00131;2025-02-07;Norte;AM;Isabela Costa;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-00132;2025-02-08;Centro-Oeste;MT;Henrique Alves;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00133;2025-02-08;Norte;TO;Isabela Costa;Loja Física;Acessórios;Mochila Notebook;7;219.0;0.1;95.0
+PED-00134;2025-02-08;Sul;PR;Elisa Prado;Loja Física;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00135;2025-02-09;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.15;520.0
+PED-00136;2025-02-09;Nordeste;BA;Felipe Araújo;Televendas;Acessórios;Mouse sem Fio;4;149.0;0.0;62.0
+PED-00137;2025-02-09;Centro-Oeste;MT;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.0;48.0
+PED-00138;2025-02-09;Nordeste;MA;Felipe Araújo;Televendas;Acessórios;Carregador Turbo;7;129.0;0.0;48.0
+PED-00139;2025-02-10;Nordeste;PE;Felipe Araújo;Loja Física;Acessórios;Mochila Notebook;2;219.0;0.15;95.0
+PED-00140;2025-02-11;Nordeste;MA;Gabriela Nunes;Loja Física;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00141;2025-02-11;Sul;SC;Diego Rocha;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.1;540.0
+PED-00142;2025-02-12;Norte;PA;Isabela Costa;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00143;2025-02-12;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.15;140.0
+PED-00144;2025-02-12;Norte;PA;Isabela Costa;E-commerce;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00145;2025-02-12;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00146;2025-02-13;Sudeste;ES;Bruno Lima;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00147;2025-02-13;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00148;2025-02-14;Sul;SC;Diego Rocha;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.0;270.0
+PED-00149;2025-02-15;Norte;AM;Isabela Costa;Televendas;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00150;2025-02-15;Sul;SC;Diego Rocha;Televendas;Acessórios;Carregador Turbo;7;129.0;0.0;48.0
+PED-00151;2025-02-15;Sudeste;MG;Carla Mendes;Televendas;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00152;2025-02-16;Sudeste;SP;Carla Mendes;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00153;2025-02-16;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00154;2025-02-17;Centro-Oeste;MS;Henrique Alves;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00155;2025-02-17;Centro-Oeste;GO;Henrique Alves;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00156;2025-02-18;Sudeste;MG;Ana Souza;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00157;2025-02-19;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00158;2025-02-19;Nordeste;PE;Gabriela Nunes;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00159;2025-02-19;Nordeste;BA;Gabriela Nunes;Televendas;Acessórios;Mouse sem Fio;10;149.0;0.0;62.0
+PED-00160;2025-02-20;Nordeste;CE;Felipe Araújo;Loja Física;Acessórios;Mouse sem Fio;1;149.0;0.0;62.0
+PED-00161;2025-02-20;Sudeste;SP;Ana Souza;Televendas;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00162;2025-02-20;Sul;SC;Elisa Prado;Televendas;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-00163;2025-02-21;Sudeste;RJ;Ana Souza;E-commerce;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-00164;2025-02-21;Norte;TO;Isabela Costa;Televendas;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-00165;2025-02-21;Sudeste;SP;Carla Mendes;Televendas;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00166;2025-02-22;Sudeste;SP;Ana Souza;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-00167;2025-02-22;Norte;AM;Isabela Costa;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00168;2025-02-22;Norte;PA;Isabela Costa;Loja Física;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-00169;2025-02-22;Sul;PR;Diego Rocha;Loja Física;Acessórios;Carregador Turbo;5;129.0;0.0;48.0
+PED-00170;2025-02-22;Sudeste;RJ;Ana Souza;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00171;2025-02-22;Sul;RS;Elisa Prado;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.0;48.0
+PED-00172;2025-02-22;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00173;2025-02-23;Norte;AM;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;9;129.0;0.0;48.0
+PED-00174;2025-02-23;Centro-Oeste;MS;Henrique Alves;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00175;2025-02-23;Sudeste;SP;Carla Mendes;Televendas;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-00176;2025-02-23;Sul;RS;Diego Rocha;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00177;2025-02-24;Sul;PR;Elisa Prado;Loja Física;Móveis;Estante Modular;2;649.0;0.1;380.0
+PED-00178;2025-02-24;Nordeste;PE;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00179;2025-02-25;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00180;2025-02-25;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00181;2025-02-25;Sul;PR;Elisa Prado;E-commerce;Acessórios;Mouse sem Fio;5;149.0;0.0;62.0
+PED-00182;2025-02-25;Sudeste;SP;Ana Souza;Loja Física;Acessórios;Mochila Notebook;4;219.0;0.05;95.0
+PED-00183;2025-02-26;Centro-Oeste;DF;Henrique Alves;Loja Física;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00184;2025-02-26;Norte;PA;Isabela Costa;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.15;270.0
+PED-00185;2025-02-26;Sudeste;RJ;Carla Mendes;E-commerce;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00186;2025-02-26;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00187;2025-02-27;Norte;PA;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.05;48.0
+PED-00188;2025-02-27;Centro-Oeste;GO;Henrique Alves;Televendas;Informática;Notebook Pro 14;3;5899.0;0.15;4300.0
+PED-00189;2025-02-28;Sudeste;ES;Carla Mendes;Loja Física;Acessórios;Mouse sem Fio;5;149.0;0.05;62.0
+PED-00190;2025-02-28;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00191;2025-02-28;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00192;2025-02-28;Sul;RS;Diego Rocha;Loja Física;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00193;2025-03-01;Centro-Oeste;MS;Henrique Alves;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00194;2025-03-01;Sudeste;MG;Carla Mendes;Loja Física;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00195;2025-03-01;Sul;RS;Diego Rocha;E-commerce;Acessórios;Carregador Turbo;10;129.0;0.15;48.0
+PED-00196;2025-03-02;Sudeste;SP;Bruno Lima;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00197;2025-03-02;Nordeste;CE;Gabriela Nunes;Loja Física;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00198;2025-03-02;Sul;SC;Elisa Prado;Televendas;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-00199;2025-03-02;Sudeste;RJ;Bruno Lima;E-commerce;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-00200;2025-03-03;Sudeste;MG;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-00201;2025-03-03;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.1;3150.0
+PED-00202;2025-03-03;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.1;140.0
+PED-00203;2025-03-03;Centro-Oeste;MT;Henrique Alves;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00204;2025-03-04;Norte;TO;Isabela Costa;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00205;2025-03-04;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00206;2025-03-04;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.1;140.0
+PED-00207;2025-03-04;Sudeste;MG;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00208;2025-03-05;Norte;PA;Isabela Costa;E-commerce;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-00209;2025-03-05;Sul;PR;Elisa Prado;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.0;760.0
+PED-00210;2025-03-05;Norte;PA;Isabela Costa;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-00211;2025-03-06;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-00212;2025-03-06;Sul;SC;Diego Rocha;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.05;520.0
+PED-00213;2025-03-06;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00214;2025-03-07;Sudeste;SP;Carla Mendes;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-00215;2025-03-07;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00216;2025-03-07;Nordeste;PE;Felipe Araújo;Loja Física;Eletrônicos;Fone Bluetooth;2;299.0;0.05;140.0
+PED-00217;2025-03-07;Sul;PR;Diego Rocha;E-commerce;Móveis;Estante Modular;2;649.0;0.0;380.0
+PED-00218;2025-03-07;Sudeste;SP;Carla Mendes;E-commerce;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-00219;2025-03-07;Sudeste;ES;Bruno Lima;Loja Física;Móveis;Cadeira Ergonômica;2;1290.0;0.1;760.0
+PED-00220;2025-03-07;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00221;2025-03-07;Sudeste;SP;Carla Mendes;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00222;2025-03-07;Sudeste;ES;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.05;520.0
+PED-00223;2025-03-07;Sudeste;MG;Bruno Lima;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00224;2025-03-07;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.05;140.0
+PED-00225;2025-03-08;Norte;PA;Isabela Costa;Televendas;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-00226;2025-03-08;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00227;2025-03-08;Sudeste;SP;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;8;219.0;0.0;95.0
+PED-00228;2025-03-09;Sudeste;ES;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;2;459.0;0.1;270.0
+PED-00229;2025-03-09;Nordeste;BA;Felipe Araújo;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-00230;2025-03-09;Nordeste;BA;Felipe Araújo;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00231;2025-03-10;Sudeste;ES;Ana Souza;Loja Física;Acessórios;Mouse sem Fio;10;149.0;0.0;62.0
+PED-00232;2025-03-10;Norte;TO;Isabela Costa;Televendas;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00233;2025-03-10;Nordeste;MA;Felipe Araújo;E-commerce;Móveis;Estante Modular;1;649.0;0.1;380.0
+PED-00234;2025-03-10;Nordeste;BA;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00235;2025-03-10;Sudeste;ES;Carla Mendes;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00236;2025-03-11;Sudeste;MG;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00237;2025-03-11;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00238;2025-03-11;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00239;2025-03-12;Norte;TO;Isabela Costa;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00240;2025-03-12;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-00241;2025-03-12;Sudeste;MG;Ana Souza;E-commerce;Informática;Teclado Mecânico;1;389.0;0.05;210.0
+PED-00242;2025-03-13;Nordeste;CE;Gabriela Nunes;Televendas;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00243;2025-03-13;Nordeste;BA;Felipe Araújo;Televendas;Móveis;Estante Modular;3;649.0;0.15;380.0
+PED-00244;2025-03-13;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00245;2025-03-14;Nordeste;MA;Felipe Araújo;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00246;2025-03-14;Nordeste;BA;Felipe Araújo;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00247;2025-03-14;Sudeste;SP;Bruno Lima;Loja Física;Informática;Teclado Mecânico;4;389.0;0.1;210.0
+PED-00248;2025-03-15;Nordeste;CE;Felipe Araújo;E-commerce;Acessórios;Carregador Turbo;6;129.0;0.05;48.0
+PED-00249;2025-03-15;Nordeste;MA;Gabriela Nunes;Loja Física;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00250;2025-03-15;Sudeste;ES;Ana Souza;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00251;2025-03-15;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mochila Notebook;1;219.0;0.0;95.0
+PED-00252;2025-03-16;Sudeste;SP;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;1;219.0;0.05;95.0
+PED-00253;2025-03-16;Norte;AM;Isabela Costa;Loja Física;Móveis;Estante Modular;2;649.0;0.05;380.0
+PED-00254;2025-03-16;Sul;PR;Diego Rocha;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.05;540.0
+PED-00255;2025-03-17;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.05;48.0
+PED-00256;2025-03-17;Nordeste;BA;Gabriela Nunes;Televendas;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00257;2025-03-17;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-00258;2025-03-17;Sudeste;RJ;Bruno Lima;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00259;2025-03-17;Norte;PA;Isabela Costa;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00260;2025-03-18;Sul;PR;Elisa Prado;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00261;2025-03-18;Norte;AM;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-00262;2025-03-19;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00263;2025-03-19;Sudeste;ES;Carla Mendes;Loja Física;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00264;2025-03-19;Nordeste;MA;Gabriela Nunes;E-commerce;Móveis;Estante Modular;3;649.0;0.1;380.0
+PED-00265;2025-03-19;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00266;2025-03-19;Nordeste;PE;Felipe Araújo;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00267;2025-03-19;Norte;TO;Isabela Costa;E-commerce;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-00268;2025-03-19;Sudeste;SP;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00269;2025-03-19;Norte;AM;Isabela Costa;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00270;2025-03-20;Sul;PR;Elisa Prado;E-commerce;Acessórios;Carregador Turbo;2;129.0;0.05;48.0
+PED-00271;2025-03-21;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;8;299.0;0.15;140.0
+PED-00272;2025-03-22;Sudeste;MG;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;2;459.0;0.05;270.0
+PED-00273;2025-03-22;Sul;RS;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;4;219.0;0.1;95.0
+PED-00274;2025-03-22;Sudeste;RJ;Bruno Lima;Loja Física;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00275;2025-03-23;Sudeste;SP;Ana Souza;Televendas;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00276;2025-03-23;Sul;SC;Elisa Prado;E-commerce;Móveis;Cadeira Ergonômica;1;1290.0;0.05;760.0
+PED-00277;2025-03-24;Sul;RS;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;8;219.0;0.05;95.0
+PED-00278;2025-03-24;Sul;RS;Diego Rocha;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00279;2025-03-24;Nordeste;CE;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00280;2025-03-24;Norte;PA;Isabela Costa;E-commerce;Acessórios;Mouse sem Fio;3;149.0;0.0;62.0
+PED-00281;2025-03-24;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00282;2025-03-24;Nordeste;MA;Felipe Araújo;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.05;520.0
+PED-00283;2025-03-25;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.0;140.0
+PED-00284;2025-03-25;Sul;PR;Diego Rocha;E-commerce;Acessórios;Mouse sem Fio;6;149.0;0.0;62.0
+PED-00285;2025-03-25;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00286;2025-03-25;Sudeste;RJ;Ana Souza;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-00287;2025-03-25;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Mochila Notebook;2;219.0;0.1;95.0
+PED-00288;2025-03-26;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00289;2025-03-26;Nordeste;MA;Gabriela Nunes;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.0;48.0
+PED-00290;2025-03-26;Norte;PA;Isabela Costa;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-00291;2025-03-26;Sul;RS;Elisa Prado;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.15;760.0
+PED-00292;2025-03-26;Sudeste;RJ;Bruno Lima;Televendas;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00293;2025-03-26;Centro-Oeste;GO;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.0;48.0
+PED-00294;2025-03-26;Sudeste;ES;Ana Souza;Loja Física;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00295;2025-03-26;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.05;95.0
+PED-00296;2025-03-27;Sul;RS;Elisa Prado;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.15;2700.0
+PED-00297;2025-03-27;Nordeste;MA;Felipe Araújo;Loja Física;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00298;2025-03-27;Sul;SC;Diego Rocha;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00299;2025-03-27;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-00300;2025-03-28;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00301;2025-03-28;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00302;2025-03-28;Nordeste;CE;Gabriela Nunes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00303;2025-03-28;Norte;AM;Isabela Costa;Televendas;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-00304;2025-03-28;Sudeste;RJ;Ana Souza;Televendas;Acessórios;Carregador Turbo;4;129.0;0.05;48.0
+PED-00305;2025-03-28;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00306;2025-03-28;Nordeste;BA;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00307;2025-03-28;Sul;SC;Elisa Prado;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00308;2025-03-28;Nordeste;PE;Gabriela Nunes;Loja Física;Acessórios;Carregador Turbo;9;129.0;0.05;48.0
+PED-00309;2025-03-29;Nordeste;PE;Felipe Araújo;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-00310;2025-03-29;Norte;TO;Isabela Costa;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00311;2025-03-29;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.0;140.0
+PED-00312;2025-03-29;Norte;AM;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00313;2025-03-29;Sul;SC;Elisa Prado;E-commerce;Móveis;Cadeira Ergonômica;1;1290.0;0.15;760.0
+PED-00314;2025-03-30;Nordeste;BA;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;2;389.0;0.15;210.0
+PED-00315;2025-03-30;Sudeste;ES;Bruno Lima;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00316;2025-03-30;Sudeste;RJ;Bruno Lima;Loja Física;Móveis;Cadeira Ergonômica;4;1290.0;0.0;760.0
+PED-00317;2025-03-31;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.1;140.0
+PED-00318;2025-03-31;Sudeste;RJ;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00319;2025-04-01;Sul;SC;Elisa Prado;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00320;2025-04-01;Norte;PA;Isabela Costa;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00321;2025-04-01;Sudeste;ES;Ana Souza;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.0;95.0
+PED-00322;2025-04-01;Nordeste;PE;Felipe Araújo;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00323;2025-04-01;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00324;2025-04-01;Sul;RS;Elisa Prado;Loja Física;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-00325;2025-04-01;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.15;2350.0
+PED-00326;2025-04-02;Sul;PR;Diego Rocha;Loja Física;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00327;2025-04-02;Nordeste;BA;Gabriela Nunes;Televendas;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00328;2025-04-02;Sudeste;MG;Bruno Lima;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00329;2025-04-02;Sudeste;ES;Carla Mendes;E-commerce;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00330;2025-04-02;Nordeste;PE;Felipe Araújo;Loja Física;Acessórios;Carregador Turbo;2;129.0;0.15;48.0
+PED-00331;2025-04-02;Sudeste;SP;Ana Souza;Televendas;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00332;2025-04-03;Sul;SC;Diego Rocha;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00333;2025-04-03;Norte;AM;Isabela Costa;E-commerce;Acessórios;Mochila Notebook;8;219.0;0.1;95.0
+PED-00334;2025-04-03;Norte;AM;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00335;2025-04-03;Norte;AM;Isabela Costa;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00336;2025-04-03;Sudeste;SP;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00337;2025-04-03;Norte;AM;Isabela Costa;E-commerce;Informática;Teclado Mecânico;5;389.0;0.15;210.0
+PED-00338;2025-04-04;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Mouse sem Fio;8;149.0;0.0;62.0
+PED-00339;2025-04-04;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00340;2025-04-04;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-00341;2025-04-04;Sudeste;ES;Bruno Lima;Televendas;Informática;Teclado Mecânico;1;389.0;0.0;210.0
+PED-00342;2025-04-05;Nordeste;CE;Felipe Araújo;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.1;48.0
+PED-00343;2025-04-05;Norte;PA;Isabela Costa;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-00344;2025-04-06;Sul;RS;Elisa Prado;E-commerce;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-00345;2025-04-06;Sul;SC;Elisa Prado;Loja Física;Informática;Teclado Mecânico;1;389.0;0.1;210.0
+PED-00346;2025-04-06;Norte;TO;Isabela Costa;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.1;520.0
+PED-00347;2025-04-07;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00348;2025-04-08;Sudeste;SP;Ana Souza;E-commerce;Acessórios;Carregador Turbo;6;129.0;0.1;48.0
+PED-00349;2025-04-08;Sudeste;MG;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.1;270.0
+PED-00350;2025-04-09;Sul;SC;Elisa Prado;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00351;2025-04-09;Sul;RS;Elisa Prado;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00352;2025-04-10;Norte;TO;Isabela Costa;Televendas;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00353;2025-04-11;Sul;PR;Diego Rocha;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.15;48.0
+PED-00354;2025-04-11;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00355;2025-04-12;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00356;2025-04-12;Sudeste;RJ;Carla Mendes;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00357;2025-04-12;Sul;RS;Diego Rocha;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00358;2025-04-12;Sudeste;SP;Bruno Lima;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.15;2350.0
+PED-00359;2025-04-12;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00360;2025-04-13;Sul;RS;Elisa Prado;Loja Física;Acessórios;Carregador Turbo;4;129.0;0.1;48.0
+PED-00361;2025-04-13;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00362;2025-04-14;Centro-Oeste;DF;Henrique Alves;Loja Física;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-00363;2025-04-14;Centro-Oeste;DF;Henrique Alves;Loja Física;Acessórios;Mochila Notebook;1;219.0;0.05;95.0
+PED-00364;2025-04-14;Sudeste;ES;Carla Mendes;E-commerce;Móveis;Estante Modular;1;649.0;0.1;380.0
+PED-00365;2025-04-14;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.05;140.0
+PED-00366;2025-04-15;Sudeste;ES;Carla Mendes;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.05;520.0
+PED-00367;2025-04-15;Centro-Oeste;MT;Henrique Alves;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.15;2700.0
+PED-00368;2025-04-15;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00369;2025-04-15;Sudeste;SP;Ana Souza;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00370;2025-04-15;Centro-Oeste;DF;Henrique Alves;Televendas;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00371;2025-04-16;Sul;RS;Diego Rocha;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00372;2025-04-16;Nordeste;PE;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00373;2025-04-16;Sudeste;SP;Bruno Lima;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-00374;2025-04-16;Centro-Oeste;GO;Henrique Alves;Loja Física;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-00375;2025-04-16;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00376;2025-04-16;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00377;2025-04-17;Norte;TO;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00378;2025-04-17;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00379;2025-04-17;Sudeste;ES;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-00380;2025-04-17;Nordeste;PE;Gabriela Nunes;E-commerce;Acessórios;Carregador Turbo;9;129.0;0.1;48.0
+PED-00381;2025-04-18;Sul;SC;Diego Rocha;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00382;2025-04-18;Nordeste;CE;Gabriela Nunes;E-commerce;Móveis;Estante Modular;1;649.0;0.0;380.0
+PED-00383;2025-04-18;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.0;270.0
+PED-00384;2025-04-18;Norte;TO;Isabela Costa;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00385;2025-04-18;Sudeste;SP;Bruno Lima;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00386;2025-04-19;Sul;RS;Elisa Prado;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00387;2025-04-19;Nordeste;PE;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00388;2025-04-19;Sudeste;SP;Bruno Lima;Televendas;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00389;2025-04-19;Sudeste;SP;Ana Souza;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.05;48.0
+PED-00390;2025-04-20;Sudeste;ES;Carla Mendes;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.1;540.0
+PED-00391;2025-04-20;Sudeste;MG;Bruno Lima;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00392;2025-04-21;Sudeste;MG;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-00393;2025-04-21;Sul;RS;Diego Rocha;Televendas;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-00394;2025-04-21;Sudeste;ES;Bruno Lima;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00395;2025-04-21;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-00396;2025-04-21;Norte;PA;Isabela Costa;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-00397;2025-04-21;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.1;540.0
+PED-00398;2025-04-22;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00399;2025-04-22;Sudeste;RJ;Ana Souza;Loja Física;Acessórios;Mouse sem Fio;2;149.0;0.05;62.0
+PED-00400;2025-04-22;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00401;2025-04-22;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00402;2025-04-23;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00403;2025-04-23;Sudeste;SP;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.1;270.0
+PED-00404;2025-04-24;Sudeste;RJ;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00405;2025-04-24;Norte;TO;Isabela Costa;Loja Física;Acessórios;Carregador Turbo;8;129.0;0.0;48.0
+PED-00406;2025-04-25;Nordeste;BA;Felipe Araújo;Loja Física;Acessórios;Carregador Turbo;5;129.0;0.0;48.0
+PED-00407;2025-04-25;Sul;RS;Diego Rocha;Loja Física;Acessórios;Mouse sem Fio;5;149.0;0.0;62.0
+PED-00408;2025-04-25;Sul;SC;Elisa Prado;E-commerce;Móveis;Estante Modular;1;649.0;0.0;380.0
+PED-00409;2025-04-25;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00410;2025-04-25;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-00411;2025-04-25;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00412;2025-04-25;Norte;AM;Isabela Costa;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00413;2025-04-27;Sudeste;ES;Carla Mendes;E-commerce;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-00414;2025-04-27;Centro-Oeste;DF;Henrique Alves;Televendas;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00415;2025-04-27;Nordeste;CE;Gabriela Nunes;E-commerce;Acessórios;Mochila Notebook;4;219.0;0.0;95.0
+PED-00416;2025-04-27;Sul;SC;Diego Rocha;E-commerce;Móveis;Estante Modular;2;649.0;0.0;380.0
+PED-00417;2025-04-28;Centro-Oeste;MS;Henrique Alves;Televendas;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-00418;2025-04-29;Sudeste;MG;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-00419;2025-04-29;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-00420;2025-04-29;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00421;2025-05-01;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00422;2025-05-01;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00423;2025-05-01;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00424;2025-05-01;Centro-Oeste;MT;Henrique Alves;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-00425;2025-05-01;Sudeste;RJ;Bruno Lima;Loja Física;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00426;2025-05-01;Sul;SC;Elisa Prado;E-commerce;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-00427;2025-05-01;Sul;RS;Elisa Prado;Loja Física;Acessórios;Mochila Notebook;5;219.0;0.1;95.0
+PED-00428;2025-05-02;Sudeste;MG;Ana Souza;Loja Física;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00429;2025-05-02;Sudeste;MG;Ana Souza;E-commerce;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-00430;2025-05-02;Sudeste;ES;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-00431;2025-05-02;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-00432;2025-05-02;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00433;2025-05-02;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.1;520.0
+PED-00434;2025-05-02;Nordeste;CE;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00435;2025-05-02;Sul;SC;Diego Rocha;E-commerce;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-00436;2025-05-03;Sul;PR;Diego Rocha;Televendas;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.05;520.0
+PED-00437;2025-05-03;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00438;2025-05-03;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00439;2025-05-03;Nordeste;BA;Felipe Araújo;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00440;2025-05-04;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00441;2025-05-04;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00442;2025-05-04;Sudeste;SP;Ana Souza;Televendas;Acessórios;Mochila Notebook;1;219.0;0.0;95.0
+PED-00443;2025-05-05;Nordeste;PE;Gabriela Nunes;E-commerce;Acessórios;Mouse sem Fio;4;149.0;0.0;62.0
+PED-00444;2025-05-05;Sul;PR;Diego Rocha;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00445;2025-05-05;Sudeste;MG;Ana Souza;E-commerce;Móveis;Cadeira Ergonômica;2;1290.0;0.1;760.0
+PED-00446;2025-05-05;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.05;140.0
+PED-00447;2025-05-05;Sudeste;SP;Ana Souza;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00448;2025-05-05;Sudeste;RJ;Ana Souza;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00449;2025-05-05;Sudeste;SP;Ana Souza;Loja Física;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00450;2025-05-05;Sul;SC;Elisa Prado;Televendas;Móveis;Mesa de Escritório;3;899.0;0.05;540.0
+PED-00451;2025-05-05;Norte;TO;Isabela Costa;E-commerce;Acessórios;Mouse sem Fio;3;149.0;0.1;62.0
+PED-00452;2025-05-06;Nordeste;BA;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00453;2025-05-06;Sudeste;MG;Ana Souza;Loja Física;Acessórios;Carregador Turbo;3;129.0;0.1;48.0
+PED-00454;2025-05-06;Sudeste;SP;Bruno Lima;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-00455;2025-05-06;Sudeste;MG;Bruno Lima;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00456;2025-05-06;Sul;SC;Diego Rocha;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.05;95.0
+PED-00457;2025-05-06;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00458;2025-05-07;Sul;PR;Elisa Prado;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-00459;2025-05-07;Sudeste;RJ;Ana Souza;Loja Física;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-00460;2025-05-07;Nordeste;BA;Gabriela Nunes;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-00461;2025-05-07;Sudeste;MG;Bruno Lima;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00462;2025-05-08;Sul;RS;Elisa Prado;Televendas;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-00463;2025-05-08;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00464;2025-05-08;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.05;48.0
+PED-00465;2025-05-08;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00466;2025-05-10;Sul;RS;Elisa Prado;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.05;48.0
+PED-00467;2025-05-10;Sudeste;SP;Ana Souza;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00468;2025-05-10;Sul;PR;Diego Rocha;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00469;2025-05-10;Sul;PR;Elisa Prado;E-commerce;Acessórios;Mouse sem Fio;7;149.0;0.0;62.0
+PED-00470;2025-05-10;Sudeste;RJ;Ana Souza;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00471;2025-05-11;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.0;140.0
+PED-00472;2025-05-11;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00473;2025-05-11;Sudeste;RJ;Ana Souza;Televendas;Móveis;Estante Modular;3;649.0;0.15;380.0
+PED-00474;2025-05-11;Sul;PR;Diego Rocha;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00475;2025-05-11;Sul;PR;Elisa Prado;Loja Física;Acessórios;Mouse sem Fio;2;149.0;0.1;62.0
+PED-00476;2025-05-11;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00477;2025-05-12;Norte;AM;Isabela Costa;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00478;2025-05-12;Sudeste;SP;Ana Souza;Loja Física;Informática;Teclado Mecânico;1;389.0;0.0;210.0
+PED-00479;2025-05-13;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00480;2025-05-13;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00481;2025-05-13;Sudeste;MG;Carla Mendes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-00482;2025-05-13;Sul;SC;Diego Rocha;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.15;540.0
+PED-00483;2025-05-13;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-00484;2025-05-14;Nordeste;PE;Felipe Araújo;Televendas;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-00485;2025-05-14;Nordeste;PE;Gabriela Nunes;Loja Física;Informática;"Monitor 27""";3;1499.0;0.15;980.0
+PED-00486;2025-05-14;Sudeste;MG;Bruno Lima;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-00487;2025-05-14;Sudeste;ES;Bruno Lima;Televendas;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00488;2025-05-14;Sudeste;RJ;Ana Souza;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00489;2025-05-14;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-00490;2025-05-14;Sul;SC;Elisa Prado;Televendas;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00491;2025-05-14;Sul;SC;Diego Rocha;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.15;3150.0
+PED-00492;2025-05-14;Sudeste;SP;Bruno Lima;Loja Física;Informática;Teclado Mecânico;1;389.0;0.0;210.0
+PED-00493;2025-05-15;Norte;TO;Isabela Costa;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00494;2025-05-15;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00495;2025-05-16;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.1;140.0
+PED-00496;2025-05-16;Sudeste;RJ;Ana Souza;Televendas;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00497;2025-05-16;Sudeste;ES;Ana Souza;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00498;2025-05-16;Sudeste;MG;Ana Souza;Loja Física;Acessórios;Carregador Turbo;3;129.0;0.0;48.0
+PED-00499;2025-05-16;Sudeste;SP;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00500;2025-05-16;Norte;PA;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.05;140.0
+PED-00501;2025-05-17;Sudeste;SP;Bruno Lima;E-commerce;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-00502;2025-05-17;Sudeste;SP;Bruno Lima;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00503;2025-05-18;Sudeste;RJ;Bruno Lima;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00504;2025-05-18;Nordeste;MA;Gabriela Nunes;Televendas;Acessórios;Mochila Notebook;4;219.0;0.05;95.0
+PED-00505;2025-05-18;Nordeste;BA;Felipe Araújo;Televendas;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00506;2025-05-18;Sudeste;ES;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;1;219.0;0.1;95.0
+PED-00507;2025-05-19;Norte;PA;Isabela Costa;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00508;2025-05-19;Nordeste;PE;Felipe Araújo;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.15;2700.0
+PED-00509;2025-05-20;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-00510;2025-05-20;Sul;SC;Diego Rocha;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00511;2025-05-20;Sudeste;MG;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.1;270.0
+PED-00512;2025-05-21;Nordeste;BA;Gabriela Nunes;E-commerce;Acessórios;Mochila Notebook;2;219.0;0.0;95.0
+PED-00513;2025-05-21;Sudeste;SP;Bruno Lima;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.1;270.0
+PED-00514;2025-05-21;Sudeste;RJ;Bruno Lima;Loja Física;Acessórios;Carregador Turbo;6;129.0;0.0;48.0
+PED-00515;2025-05-21;Sudeste;RJ;Carla Mendes;Televendas;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00516;2025-05-22;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00517;2025-05-22;Centro-Oeste;MT;Henrique Alves;Televendas;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00518;2025-05-22;Norte;PA;Isabela Costa;Televendas;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00519;2025-05-23;Sudeste;ES;Ana Souza;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00520;2025-05-23;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Carregador Turbo;10;129.0;0.0;48.0
+PED-00521;2025-05-23;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-00522;2025-05-23;Sul;SC;Diego Rocha;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-00523;2025-05-23;Sul;PR;Diego Rocha;Loja Física;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00524;2025-05-23;Norte;TO;Isabela Costa;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-00525;2025-05-24;Nordeste;MA;Gabriela Nunes;Loja Física;Acessórios;Mochila Notebook;4;219.0;0.05;95.0
+PED-00526;2025-05-24;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00527;2025-05-24;Sudeste;MG;Ana Souza;E-commerce;Informática;Teclado Mecânico;5;389.0;0.1;210.0
+PED-00528;2025-05-24;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.1;140.0
+PED-00529;2025-05-25;Nordeste;BA;Gabriela Nunes;E-commerce;Móveis;Estante Modular;2;649.0;0.05;380.0
+PED-00530;2025-05-25;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.15;140.0
+PED-00531;2025-05-26;Norte;TO;Isabela Costa;E-commerce;Móveis;Estante Modular;2;649.0;0.0;380.0
+PED-00532;2025-05-26;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-00533;2025-05-26;Sudeste;MG;Ana Souza;Loja Física;Acessórios;Mochila Notebook;8;219.0;0.0;95.0
+PED-00534;2025-05-26;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00535;2025-05-26;Centro-Oeste;MT;Henrique Alves;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00536;2025-05-26;Sudeste;ES;Carla Mendes;E-commerce;Acessórios;Mouse sem Fio;6;149.0;0.05;62.0
+PED-00537;2025-05-26;Sudeste;SP;Ana Souza;Loja Física;Informática;Teclado Mecânico;1;389.0;0.05;210.0
+PED-00538;2025-05-26;Sul;SC;Diego Rocha;Loja Física;Acessórios;Mouse sem Fio;9;149.0;0.1;62.0
+PED-00539;2025-05-27;Nordeste;BA;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-00540;2025-05-27;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00541;2025-05-27;Sudeste;ES;Ana Souza;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.15;48.0
+PED-00542;2025-05-28;Sudeste;ES;Bruno Lima;Loja Física;Informática;Teclado Mecânico;6;389.0;0.1;210.0
+PED-00543;2025-05-28;Sul;RS;Elisa Prado;E-commerce;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-00544;2025-05-28;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00545;2025-05-28;Norte;AM;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-00546;2025-05-28;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-00547;2025-05-28;Sul;SC;Diego Rocha;E-commerce;Acessórios;Mouse sem Fio;4;149.0;0.0;62.0
+PED-00548;2025-05-29;Sudeste;ES;Ana Souza;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.15;4300.0
+PED-00549;2025-05-30;Sudeste;ES;Carla Mendes;E-commerce;Informática;Teclado Mecânico;6;389.0;0.15;210.0
+PED-00550;2025-05-31;Sudeste;ES;Bruno Lima;Televendas;Acessórios;Carregador Turbo;5;129.0;0.0;48.0
+PED-00551;2025-05-31;Sul;RS;Diego Rocha;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00552;2025-05-31;Sudeste;RJ;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00553;2025-05-31;Sudeste;MG;Carla Mendes;E-commerce;Móveis;Estante Modular;3;649.0;0.1;380.0
+PED-00554;2025-05-31;Norte;AM;Isabela Costa;E-commerce;Acessórios;Mochila Notebook;6;219.0;0.15;95.0
+PED-00555;2025-05-31;Sudeste;ES;Bruno Lima;E-commerce;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-00556;2025-05-31;Sul;RS;Elisa Prado;Loja Física;Móveis;Estante Modular;3;649.0;0.05;380.0
+PED-00557;2025-05-31;Centro-Oeste;GO;Henrique Alves;Televendas;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00558;2025-05-31;Sudeste;SP;Carla Mendes;E-commerce;Informática;Teclado Mecânico;4;389.0;0.1;210.0
+PED-00559;2025-05-31;Nordeste;BA;Felipe Araújo;E-commerce;Acessórios;Mouse sem Fio;1;149.0;0.05;62.0
+PED-00560;2025-06-01;Sudeste;SP;Bruno Lima;E-commerce;Informática;"Monitor 27""";1;1499.0;0.05;980.0
+PED-00561;2025-06-01;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00562;2025-06-01;Centro-Oeste;MS;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;9;129.0;0.1;48.0
+PED-00563;2025-06-01;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00564;2025-06-01;Sudeste;MG;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00565;2025-06-02;Sul;SC;Diego Rocha;Loja Física;Acessórios;Mouse sem Fio;7;149.0;0.05;62.0
+PED-00566;2025-06-02;Sul;PR;Diego Rocha;Loja Física;Acessórios;Carregador Turbo;9;129.0;0.0;48.0
+PED-00567;2025-06-02;Sudeste;ES;Carla Mendes;Loja Física;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-00568;2025-06-02;Nordeste;MA;Felipe Araújo;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00569;2025-06-02;Sudeste;ES;Bruno Lima;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00570;2025-06-03;Centro-Oeste;GO;Henrique Alves;Televendas;Acessórios;Carregador Turbo;6;129.0;0.0;48.0
+PED-00571;2025-06-04;Sudeste;ES;Ana Souza;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00572;2025-06-04;Sudeste;RJ;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-00573;2025-06-04;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00574;2025-06-04;Sudeste;RJ;Ana Souza;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.0;95.0
+PED-00575;2025-06-04;Sudeste;SP;Carla Mendes;E-commerce;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-00576;2025-06-04;Nordeste;BA;Gabriela Nunes;Televendas;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00577;2025-06-05;Sudeste;RJ;Carla Mendes;Televendas;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-00578;2025-06-06;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00579;2025-06-06;Norte;TO;Isabela Costa;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.15;270.0
+PED-00580;2025-06-06;Sudeste;ES;Bruno Lima;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00581;2025-06-06;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00582;2025-06-06;Centro-Oeste;MT;Henrique Alves;Televendas;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-00583;2025-06-06;Sudeste;RJ;Carla Mendes;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00584;2025-06-07;Sudeste;SP;Bruno Lima;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.1;760.0
+PED-00585;2025-06-07;Sudeste;MG;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-00586;2025-06-07;Sudeste;SP;Bruno Lima;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00587;2025-06-07;Sudeste;RJ;Ana Souza;Televendas;Informática;Teclado Mecânico;4;389.0;0.05;210.0
+PED-00588;2025-06-08;Sudeste;MG;Ana Souza;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00589;2025-06-09;Norte;PA;Isabela Costa;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-00590;2025-06-09;Sudeste;RJ;Bruno Lima;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.1;48.0
+PED-00591;2025-06-09;Norte;TO;Isabela Costa;Televendas;Eletrodomésticos;Air Fryer 5L;3;459.0;0.15;270.0
+PED-00592;2025-06-09;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00593;2025-06-09;Sudeste;ES;Ana Souza;Loja Física;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00594;2025-06-09;Norte;TO;Isabela Costa;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00595;2025-06-10;Sul;RS;Elisa Prado;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00596;2025-06-10;Centro-Oeste;DF;Henrique Alves;Loja Física;Acessórios;Carregador Turbo;8;129.0;0.0;48.0
+PED-00597;2025-06-10;Centro-Oeste;MT;Henrique Alves;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00598;2025-06-10;Sudeste;ES;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;7;219.0;0.0;95.0
+PED-00599;2025-06-11;Sul;RS;Diego Rocha;E-commerce;Móveis;Estante Modular;1;649.0;0.0;380.0
+PED-00600;2025-06-11;Norte;TO;Isabela Costa;Loja Física;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-00601;2025-06-12;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-00602;2025-06-12;Centro-Oeste;GO;Henrique Alves;Televendas;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00603;2025-06-13;Sudeste;ES;Ana Souza;E-commerce;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-00604;2025-06-13;Sudeste;RJ;Carla Mendes;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-00605;2025-06-14;Sudeste;SP;Ana Souza;Loja Física;Móveis;Estante Modular;1;649.0;0.1;380.0
+PED-00606;2025-06-14;Sudeste;MG;Ana Souza;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00607;2025-06-14;Nordeste;PE;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00608;2025-06-16;Sudeste;SP;Carla Mendes;Televendas;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-00609;2025-06-16;Sudeste;MG;Bruno Lima;E-commerce;Acessórios;Mouse sem Fio;1;149.0;0.0;62.0
+PED-00610;2025-06-16;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00611;2025-06-16;Sudeste;RJ;Ana Souza;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00612;2025-06-16;Norte;TO;Isabela Costa;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-00613;2025-06-16;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00614;2025-06-17;Centro-Oeste;MT;Henrique Alves;Loja Física;Acessórios;Carregador Turbo;5;129.0;0.0;48.0
+PED-00615;2025-06-17;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00616;2025-06-17;Sudeste;ES;Carla Mendes;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00617;2025-06-18;Norte;TO;Isabela Costa;E-commerce;Informática;Teclado Mecânico;5;389.0;0.1;210.0
+PED-00618;2025-06-18;Centro-Oeste;GO;Henrique Alves;Loja Física;Eletrodomésticos;Air Fryer 5L;2;459.0;0.05;270.0
+PED-00619;2025-06-19;Centro-Oeste;GO;Henrique Alves;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00620;2025-06-19;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00621;2025-06-19;Nordeste;MA;Gabriela Nunes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00622;2025-06-19;Sul;RS;Diego Rocha;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-00623;2025-06-20;Sudeste;MG;Ana Souza;E-commerce;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-00624;2025-06-20;Sudeste;RJ;Carla Mendes;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00625;2025-06-20;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00626;2025-06-20;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Mouse sem Fio;9;149.0;0.05;62.0
+PED-00627;2025-06-20;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-00628;2025-06-20;Centro-Oeste;GO;Henrique Alves;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.0;760.0
+PED-00629;2025-06-20;Norte;TO;Isabela Costa;Loja Física;Acessórios;Mouse sem Fio;9;149.0;0.0;62.0
+PED-00630;2025-06-21;Sudeste;SP;Carla Mendes;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00631;2025-06-21;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00632;2025-06-21;Sul;RS;Elisa Prado;E-commerce;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-00633;2025-06-21;Sudeste;ES;Bruno Lima;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-00634;2025-06-21;Sudeste;SP;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00635;2025-06-21;Nordeste;CE;Gabriela Nunes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00636;2025-06-22;Sudeste;MG;Bruno Lima;E-commerce;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-00637;2025-06-22;Sul;SC;Elisa Prado;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00638;2025-06-23;Sudeste;ES;Carla Mendes;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.1;760.0
+PED-00639;2025-06-23;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00640;2025-06-23;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00641;2025-06-23;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00642;2025-06-24;Sudeste;ES;Carla Mendes;Loja Física;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-00643;2025-06-24;Sudeste;ES;Bruno Lima;Loja Física;Acessórios;Carregador Turbo;10;129.0;0.15;48.0
+PED-00644;2025-06-24;Sudeste;MG;Bruno Lima;E-commerce;Acessórios;Mouse sem Fio;2;149.0;0.15;62.0
+PED-00645;2025-06-24;Sudeste;RJ;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.15;3150.0
+PED-00646;2025-06-25;Sul;SC;Elisa Prado;E-commerce;Informática;Teclado Mecânico;4;389.0;0.05;210.0
+PED-00647;2025-06-25;Norte;PA;Isabela Costa;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00648;2025-06-25;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-00649;2025-06-26;Nordeste;BA;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-00650;2025-06-26;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00651;2025-06-26;Sudeste;SP;Carla Mendes;E-commerce;Móveis;Estante Modular;2;649.0;0.1;380.0
+PED-00652;2025-06-26;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.05;140.0
+PED-00653;2025-06-26;Nordeste;BA;Felipe Araújo;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00654;2025-06-26;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00655;2025-06-26;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00656;2025-06-26;Sudeste;ES;Carla Mendes;Televendas;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00657;2025-06-27;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-00658;2025-06-27;Sudeste;ES;Carla Mendes;Televendas;Acessórios;Mochila Notebook;1;219.0;0.15;95.0
+PED-00659;2025-06-27;Sudeste;MG;Carla Mendes;Loja Física;Móveis;Estante Modular;1;649.0;0.1;380.0
+PED-00660;2025-06-27;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;Fone Bluetooth;1;299.0;0.15;140.0
+PED-00661;2025-06-27;Sul;PR;Elisa Prado;E-commerce;Acessórios;Mouse sem Fio;10;149.0;0.0;62.0
+PED-00662;2025-06-27;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00663;2025-06-27;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00664;2025-06-28;Sudeste;SP;Ana Souza;Televendas;Acessórios;Mochila Notebook;8;219.0;0.05;95.0
+PED-00665;2025-06-28;Sul;RS;Diego Rocha;Loja Física;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00666;2025-06-28;Sul;PR;Diego Rocha;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-00667;2025-06-28;Sudeste;ES;Carla Mendes;Loja Física;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-00668;2025-06-29;Nordeste;PE;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-00669;2025-06-29;Sul;SC;Diego Rocha;Televendas;Acessórios;Mouse sem Fio;8;149.0;0.15;62.0
+PED-00670;2025-06-29;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.1;140.0
+PED-00671;2025-06-29;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.15;2350.0
+PED-00672;2025-06-29;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.05;140.0
+PED-00673;2025-06-30;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-00674;2025-06-30;Nordeste;MA;Gabriela Nunes;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.0;95.0
+PED-00675;2025-06-30;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-00676;2025-07-01;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00677;2025-07-01;Sudeste;RJ;Ana Souza;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00678;2025-07-02;Nordeste;MA;Gabriela Nunes;E-commerce;Acessórios;Carregador Turbo;6;129.0;0.0;48.0
+PED-00679;2025-07-02;Sul;PR;Elisa Prado;Televendas;Móveis;Cadeira Ergonômica;4;1290.0;0.1;760.0
+PED-00680;2025-07-02;Nordeste;CE;Felipe Araújo;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00681;2025-07-02;Sudeste;SP;Carla Mendes;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00682;2025-07-02;Sudeste;SP;Bruno Lima;Loja Física;Acessórios;Carregador Turbo;2;129.0;0.05;48.0
+PED-00683;2025-07-02;Sudeste;RJ;Ana Souza;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00684;2025-07-03;Centro-Oeste;MS;Henrique Alves;E-commerce;Informática;Teclado Mecânico;5;389.0;0.05;210.0
+PED-00685;2025-07-03;Sudeste;SP;Ana Souza;E-commerce;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-00686;2025-07-03;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00687;2025-07-04;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00688;2025-07-04;Sul;RS;Diego Rocha;Loja Física;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00689;2025-07-04;Sudeste;SP;Ana Souza;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00690;2025-07-04;Sudeste;RJ;Carla Mendes;E-commerce;Acessórios;Mouse sem Fio;10;149.0;0.0;62.0
+PED-00691;2025-07-04;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00692;2025-07-04;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00693;2025-07-04;Sul;PR;Diego Rocha;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00694;2025-07-04;Sudeste;SP;Carla Mendes;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00695;2025-07-04;Sudeste;ES;Carla Mendes;Televendas;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-00696;2025-07-04;Sudeste;SP;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.0;270.0
+PED-00697;2025-07-05;Nordeste;PE;Felipe Araújo;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00698;2025-07-05;Sul;RS;Elisa Prado;Televendas;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-00699;2025-07-05;Norte;AM;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00700;2025-07-05;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00701;2025-07-05;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00702;2025-07-05;Sul;PR;Diego Rocha;E-commerce;Móveis;Estante Modular;1;649.0;0.0;380.0
+PED-00703;2025-07-06;Sudeste;ES;Ana Souza;Loja Física;Acessórios;Mochila Notebook;1;219.0;0.0;95.0
+PED-00704;2025-07-06;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00705;2025-07-06;Sudeste;MG;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;6;219.0;0.0;95.0
+PED-00706;2025-07-06;Sul;PR;Elisa Prado;E-commerce;Acessórios;Mouse sem Fio;3;149.0;0.15;62.0
+PED-00707;2025-07-07;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00708;2025-07-07;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00709;2025-07-07;Sul;SC;Diego Rocha;Televendas;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-00710;2025-07-07;Sudeste;ES;Carla Mendes;Televendas;Eletrônicos;Fone Bluetooth;6;299.0;0.05;140.0
+PED-00711;2025-07-07;Sul;SC;Elisa Prado;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00712;2025-07-08;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00713;2025-07-08;Sudeste;MG;Bruno Lima;Televendas;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00714;2025-07-08;Centro-Oeste;MS;Henrique Alves;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00715;2025-07-08;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00716;2025-07-08;Sudeste;SP;Carla Mendes;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00717;2025-07-09;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00718;2025-07-10;Nordeste;CE;Felipe Araújo;Loja Física;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-00719;2025-07-10;Sudeste;ES;Ana Souza;Loja Física;Informática;"Monitor 27""";2;1499.0;0.15;980.0
+PED-00720;2025-07-10;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.05;140.0
+PED-00721;2025-07-10;Sudeste;ES;Ana Souza;Televendas;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00722;2025-07-10;Sudeste;RJ;Carla Mendes;Loja Física;Móveis;Cadeira Ergonômica;4;1290.0;0.15;760.0
+PED-00723;2025-07-10;Sul;PR;Diego Rocha;Televendas;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00724;2025-07-11;Centro-Oeste;MS;Henrique Alves;Televendas;Informática;Teclado Mecânico;2;389.0;0.1;210.0
+PED-00725;2025-07-11;Sudeste;SP;Bruno Lima;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00726;2025-07-12;Sudeste;RJ;Carla Mendes;E-commerce;Informática;"Monitor 27""";4;1499.0;0.15;980.0
+PED-00727;2025-07-12;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00728;2025-07-12;Nordeste;CE;Felipe Araújo;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-00729;2025-07-12;Sudeste;MG;Carla Mendes;Loja Física;Acessórios;Mouse sem Fio;3;149.0;0.0;62.0
+PED-00730;2025-07-12;Nordeste;MA;Gabriela Nunes;Televendas;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-00731;2025-07-13;Sul;PR;Elisa Prado;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00732;2025-07-13;Norte;TO;Isabela Costa;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00733;2025-07-13;Sul;PR;Elisa Prado;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-00734;2025-07-13;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00735;2025-07-13;Sudeste;ES;Bruno Lima;Televendas;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-00736;2025-07-13;Nordeste;PE;Felipe Araújo;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00737;2025-07-13;Centro-Oeste;DF;Henrique Alves;Loja Física;Acessórios;Mouse sem Fio;4;149.0;0.0;62.0
+PED-00738;2025-07-13;Sudeste;MG;Ana Souza;E-commerce;Móveis;Cadeira Ergonômica;2;1290.0;0.05;760.0
+PED-00739;2025-07-13;Sudeste;RJ;Carla Mendes;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-00740;2025-07-13;Sudeste;SP;Carla Mendes;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.1;48.0
+PED-00741;2025-07-14;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00742;2025-07-14;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00743;2025-07-15;Sudeste;SP;Carla Mendes;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00744;2025-07-15;Sudeste;SP;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00745;2025-07-15;Sudeste;RJ;Ana Souza;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00746;2025-07-16;Sudeste;RJ;Bruno Lima;Loja Física;Acessórios;Mochila Notebook;3;219.0;0.1;95.0
+PED-00747;2025-07-16;Sul;RS;Diego Rocha;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.05;48.0
+PED-00748;2025-07-16;Norte;TO;Isabela Costa;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00749;2025-07-17;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00750;2025-07-17;Sul;PR;Elisa Prado;Televendas;Eletrônicos;Fone Bluetooth;2;299.0;0.0;140.0
+PED-00751;2025-07-17;Nordeste;CE;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00752;2025-07-19;Sul;PR;Elisa Prado;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00753;2025-07-19;Nordeste;PE;Felipe Araújo;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.05;48.0
+PED-00754;2025-07-19;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-00755;2025-07-19;Nordeste;CE;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.15;2700.0
+PED-00756;2025-07-19;Nordeste;CE;Felipe Araújo;E-commerce;Informática;"Monitor 27""";4;1499.0;0.15;980.0
+PED-00757;2025-07-19;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00758;2025-07-19;Nordeste;BA;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-00759;2025-07-20;Sudeste;MG;Bruno Lima;E-commerce;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00760;2025-07-21;Sudeste;SP;Bruno Lima;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.15;2350.0
+PED-00761;2025-07-22;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00762;2025-07-22;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mouse sem Fio;3;149.0;0.0;62.0
+PED-00763;2025-07-22;Centro-Oeste;MT;Henrique Alves;Loja Física;Móveis;Cadeira Ergonômica;4;1290.0;0.1;760.0
+PED-00764;2025-07-22;Sudeste;MG;Bruno Lima;E-commerce;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-00765;2025-07-22;Sudeste;SP;Bruno Lima;Televendas;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00766;2025-07-22;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-00767;2025-07-22;Nordeste;CE;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00768;2025-07-22;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-00769;2025-07-23;Nordeste;CE;Felipe Araújo;E-commerce;Acessórios;Mouse sem Fio;3;149.0;0.05;62.0
+PED-00770;2025-07-23;Norte;AM;Isabela Costa;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00771;2025-07-23;Sudeste;RJ;Bruno Lima;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.15;520.0
+PED-00772;2025-07-23;Sudeste;MG;Carla Mendes;E-commerce;Móveis;Cadeira Ergonômica;2;1290.0;0.1;760.0
+PED-00773;2025-07-24;Sul;SC;Diego Rocha;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-00774;2025-07-24;Sudeste;MG;Ana Souza;E-commerce;Informática;"Monitor 27""";4;1499.0;0.15;980.0
+PED-00775;2025-07-24;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Estante Modular;2;649.0;0.0;380.0
+PED-00776;2025-07-25;Nordeste;CE;Gabriela Nunes;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00777;2025-07-25;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00778;2025-07-25;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-00779;2025-07-26;Nordeste;PE;Felipe Araújo;Televendas;Informática;Teclado Mecânico;6;389.0;0.1;210.0
+PED-00780;2025-07-26;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-00781;2025-07-26;Norte;PA;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.05;48.0
+PED-00782;2025-07-26;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00783;2025-07-26;Sudeste;SP;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00784;2025-07-26;Nordeste;PE;Felipe Araújo;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00785;2025-07-27;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00786;2025-07-27;Nordeste;CE;Felipe Araújo;Loja Física;Eletrônicos;Fone Bluetooth;8;299.0;0.1;140.0
+PED-00787;2025-07-27;Sul;PR;Diego Rocha;Televendas;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00788;2025-07-27;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00789;2025-07-28;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.15;270.0
+PED-00790;2025-07-28;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-00791;2025-07-29;Nordeste;CE;Felipe Araújo;Loja Física;Acessórios;Carregador Turbo;9;129.0;0.0;48.0
+PED-00792;2025-07-29;Nordeste;MA;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-00793;2025-07-30;Norte;AM;Isabela Costa;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00794;2025-07-30;Centro-Oeste;MS;Henrique Alves;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00795;2025-07-30;Sudeste;MG;Carla Mendes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00796;2025-07-31;Sudeste;ES;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.05;520.0
+PED-00797;2025-07-31;Sudeste;MG;Ana Souza;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00798;2025-08-01;Sul;PR;Elisa Prado;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.15;540.0
+PED-00799;2025-08-01;Sul;SC;Elisa Prado;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00800;2025-08-01;Sul;RS;Elisa Prado;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-00801;2025-08-02;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.15;2350.0
+PED-00802;2025-08-02;Nordeste;BA;Felipe Araújo;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00803;2025-08-03;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.05;48.0
+PED-00804;2025-08-03;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.05;140.0
+PED-00805;2025-08-03;Sudeste;MG;Bruno Lima;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00806;2025-08-03;Norte;TO;Isabela Costa;E-commerce;Informática;Teclado Mecânico;1;389.0;0.0;210.0
+PED-00807;2025-08-03;Centro-Oeste;GO;Henrique Alves;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00808;2025-08-03;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00809;2025-08-03;Nordeste;MA;Gabriela Nunes;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00810;2025-08-04;Nordeste;PE;Felipe Araújo;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.15;540.0
+PED-00811;2025-08-04;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00812;2025-08-04;Sul;SC;Diego Rocha;Loja Física;Informática;Teclado Mecânico;4;389.0;0.1;210.0
+PED-00813;2025-08-04;Sul;RS;Diego Rocha;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.05;95.0
+PED-00814;2025-08-05;Sul;SC;Elisa Prado;E-commerce;Móveis;Estante Modular;3;649.0;0.05;380.0
+PED-00815;2025-08-06;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00816;2025-08-06;Sudeste;MG;Carla Mendes;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00817;2025-08-07;Sudeste;SP;Carla Mendes;E-commerce;Móveis;Estante Modular;1;649.0;0.0;380.0
+PED-00818;2025-08-07;Sudeste;RJ;Ana Souza;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00819;2025-08-07;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-00820;2025-08-08;Nordeste;BA;Felipe Araújo;E-commerce;Acessórios;Mouse sem Fio;8;149.0;0.1;62.0
+PED-00821;2025-08-08;Sudeste;MG;Ana Souza;E-commerce;Móveis;Estante Modular;2;649.0;0.15;380.0
+PED-00822;2025-08-09;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.1;520.0
+PED-00823;2025-08-09;Sul;PR;Elisa Prado;Loja Física;Acessórios;Mouse sem Fio;3;149.0;0.05;62.0
+PED-00824;2025-08-09;Sul;PR;Elisa Prado;E-commerce;Informática;Teclado Mecânico;1;389.0;0.1;210.0
+PED-00825;2025-08-09;Sudeste;ES;Carla Mendes;E-commerce;Móveis;Cadeira Ergonômica;2;1290.0;0.0;760.0
+PED-00826;2025-08-09;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-00827;2025-08-10;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00828;2025-08-12;Norte;TO;Isabela Costa;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.05;140.0
+PED-00829;2025-08-12;Sudeste;ES;Bruno Lima;Televendas;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00830;2025-08-12;Sudeste;MG;Carla Mendes;Loja Física;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-00831;2025-08-12;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00832;2025-08-13;Sul;SC;Diego Rocha;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-00833;2025-08-13;Sudeste;ES;Ana Souza;Loja Física;Informática;"Monitor 27""";1;1499.0;0.15;980.0
+PED-00834;2025-08-13;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-00835;2025-08-14;Nordeste;BA;Felipe Araújo;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.15;270.0
+PED-00836;2025-08-14;Nordeste;CE;Felipe Araújo;Loja Física;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-00837;2025-08-14;Sudeste;SP;Bruno Lima;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-00838;2025-08-14;Sudeste;RJ;Carla Mendes;E-commerce;Informática;Teclado Mecânico;6;389.0;0.05;210.0
+PED-00839;2025-08-14;Norte;AM;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-00840;2025-08-14;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00841;2025-08-14;Sudeste;SP;Carla Mendes;Loja Física;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00842;2025-08-15;Centro-Oeste;MS;Henrique Alves;Televendas;Acessórios;Carregador Turbo;6;129.0;0.05;48.0
+PED-00843;2025-08-15;Norte;AM;Isabela Costa;Loja Física;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-00844;2025-08-15;Sul;RS;Elisa Prado;Loja Física;Acessórios;Mochila Notebook;4;219.0;0.1;95.0
+PED-00845;2025-08-15;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00846;2025-08-15;Sudeste;ES;Ana Souza;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-00847;2025-08-15;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.15;2700.0
+PED-00848;2025-08-16;Sudeste;SP;Ana Souza;Loja Física;Informática;Teclado Mecânico;1;389.0;0.0;210.0
+PED-00849;2025-08-16;Sul;RS;Elisa Prado;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00850;2025-08-16;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00851;2025-08-16;Sudeste;MG;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-00852;2025-08-16;Sudeste;SP;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00853;2025-08-17;Sudeste;SP;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.0;95.0
+PED-00854;2025-08-17;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00855;2025-08-17;Sudeste;RJ;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;4;459.0;0.15;270.0
+PED-00856;2025-08-17;Sul;RS;Diego Rocha;Televendas;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-00857;2025-08-17;Sudeste;ES;Carla Mendes;E-commerce;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00858;2025-08-18;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.0;270.0
+PED-00859;2025-08-18;Sul;SC;Diego Rocha;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-00860;2025-08-18;Sudeste;MG;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-00861;2025-08-18;Nordeste;CE;Felipe Araújo;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00862;2025-08-19;Sudeste;RJ;Carla Mendes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00863;2025-08-19;Sul;SC;Elisa Prado;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-00864;2025-08-19;Sudeste;SP;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;6;219.0;0.05;95.0
+PED-00865;2025-08-19;Sul;SC;Diego Rocha;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00866;2025-08-19;Sudeste;SP;Carla Mendes;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00867;2025-08-19;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mochila Notebook;4;219.0;0.0;95.0
+PED-00868;2025-08-20;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00869;2025-08-20;Sudeste;ES;Ana Souza;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.0;760.0
+PED-00870;2025-08-20;Centro-Oeste;GO;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.05;48.0
+PED-00871;2025-08-20;Nordeste;BA;Felipe Araújo;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00872;2025-08-21;Nordeste;MA;Gabriela Nunes;E-commerce;Acessórios;Carregador Turbo;9;129.0;0.05;48.0
+PED-00873;2025-08-21;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.05;140.0
+PED-00874;2025-08-22;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00875;2025-08-22;Sudeste;SP;Carla Mendes;Televendas;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-00876;2025-08-22;Sudeste;SP;Ana Souza;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-00877;2025-08-22;Nordeste;CE;Felipe Araújo;E-commerce;Acessórios;Mouse sem Fio;7;149.0;0.0;62.0
+PED-00878;2025-08-23;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.1;140.0
+PED-00879;2025-08-23;Nordeste;CE;Gabriela Nunes;Loja Física;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-00880;2025-08-23;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00881;2025-08-23;Norte;AM;Isabela Costa;Televendas;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-00882;2025-08-24;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00883;2025-08-24;Norte;PA;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.1;48.0
+PED-00884;2025-08-24;Sudeste;RJ;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-00885;2025-08-24;Norte;AM;Isabela Costa;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.1;140.0
+PED-00886;2025-08-24;Sul;SC;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00887;2025-08-25;Centro-Oeste;GO;Henrique Alves;Televendas;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-00888;2025-08-25;Sul;RS;Elisa Prado;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.05;95.0
+PED-00889;2025-08-25;Sudeste;RJ;Carla Mendes;E-commerce;Informática;Teclado Mecânico;4;389.0;0.1;210.0
+PED-00890;2025-08-25;Sudeste;MG;Carla Mendes;Loja Física;Acessórios;Mochila Notebook;1;219.0;0.05;95.0
+PED-00891;2025-08-26;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00892;2025-08-26;Norte;TO;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00893;2025-08-27;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00894;2025-08-27;Sul;PR;Diego Rocha;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.15;4300.0
+PED-00895;2025-08-27;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mouse sem Fio;9;149.0;0.05;62.0
+PED-00896;2025-08-27;Norte;PA;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00897;2025-08-27;Sul;PR;Elisa Prado;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00898;2025-08-27;Nordeste;CE;Felipe Araújo;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.15;2700.0
+PED-00899;2025-08-27;Sudeste;ES;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.15;3150.0
+PED-00900;2025-08-27;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-00901;2025-08-28;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00902;2025-08-28;Sudeste;RJ;Carla Mendes;Loja Física;Acessórios;Carregador Turbo;6;129.0;0.0;48.0
+PED-00903;2025-08-28;Norte;TO;Isabela Costa;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-00904;2025-08-29;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.15;2350.0
+PED-00905;2025-08-29;Nordeste;BA;Gabriela Nunes;Loja Física;Acessórios;Carregador Turbo;2;129.0;0.0;48.0
+PED-00906;2025-08-29;Nordeste;BA;Felipe Araújo;E-commerce;Móveis;Estante Modular;3;649.0;0.15;380.0
+PED-00907;2025-08-30;Sudeste;ES;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-00908;2025-08-30;Sudeste;MG;Ana Souza;Loja Física;Acessórios;Mouse sem Fio;7;149.0;0.1;62.0
+PED-00909;2025-08-31;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00910;2025-08-31;Norte;TO;Isabela Costa;Loja Física;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-00911;2025-08-31;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-00912;2025-08-31;Sudeste;RJ;Bruno Lima;Loja Física;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-00913;2025-08-31;Nordeste;MA;Felipe Araújo;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-00914;2025-09-01;Sudeste;MG;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-00915;2025-09-01;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00916;2025-09-01;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00917;2025-09-02;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.0;95.0
+PED-00918;2025-09-02;Sudeste;SP;Bruno Lima;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.15;2350.0
+PED-00919;2025-09-02;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-00920;2025-09-02;Sul;PR;Diego Rocha;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00921;2025-09-02;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-00922;2025-09-02;Sudeste;ES;Ana Souza;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00923;2025-09-02;Sudeste;MG;Carla Mendes;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00924;2025-09-03;Sudeste;ES;Ana Souza;Loja Física;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00925;2025-09-03;Centro-Oeste;MS;Henrique Alves;E-commerce;Acessórios;Mouse sem Fio;5;149.0;0.0;62.0
+PED-00926;2025-09-03;Sul;SC;Diego Rocha;Loja Física;Acessórios;Mouse sem Fio;1;149.0;0.1;62.0
+PED-00927;2025-09-03;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00928;2025-09-03;Norte;PA;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00929;2025-09-03;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00930;2025-09-04;Centro-Oeste;DF;Henrique Alves;Loja Física;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-00931;2025-09-04;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-00932;2025-09-04;Sul;PR;Diego Rocha;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.15;4300.0
+PED-00933;2025-09-04;Centro-Oeste;GO;Henrique Alves;E-commerce;Acessórios;Mouse sem Fio;9;149.0;0.0;62.0
+PED-00934;2025-09-06;Nordeste;MA;Felipe Araújo;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-00935;2025-09-06;Nordeste;PE;Gabriela Nunes;Televendas;Informática;Teclado Mecânico;5;389.0;0.05;210.0
+PED-00936;2025-09-06;Norte;PA;Isabela Costa;E-commerce;Móveis;Estante Modular;3;649.0;0.15;380.0
+PED-00937;2025-09-07;Sul;RS;Diego Rocha;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.15;4300.0
+PED-00938;2025-09-07;Norte;TO;Isabela Costa;E-commerce;Informática;Teclado Mecânico;6;389.0;0.1;210.0
+PED-00939;2025-09-07;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-00940;2025-09-07;Sudeste;RJ;Bruno Lima;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-00941;2025-09-07;Nordeste;BA;Felipe Araújo;Televendas;Acessórios;Mouse sem Fio;4;149.0;0.0;62.0
+PED-00942;2025-09-08;Sul;PR;Elisa Prado;E-commerce;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-00943;2025-09-08;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00944;2025-09-08;Nordeste;MA;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-00945;2025-09-09;Nordeste;BA;Felipe Araújo;Loja Física;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00946;2025-09-09;Sudeste;ES;Carla Mendes;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.15;540.0
+PED-00947;2025-09-09;Sudeste;MG;Carla Mendes;Televendas;Eletrônicos;Fone Bluetooth;8;299.0;0.1;140.0
+PED-00948;2025-09-09;Sudeste;SP;Carla Mendes;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.05;540.0
+PED-00949;2025-09-09;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-00950;2025-09-09;Nordeste;CE;Felipe Araújo;Televendas;Eletrodomésticos;Air Fryer 5L;2;459.0;0.05;270.0
+PED-00951;2025-09-09;Sul;SC;Diego Rocha;E-commerce;Móveis;Estante Modular;3;649.0;0.1;380.0
+PED-00952;2025-09-10;Nordeste;CE;Felipe Araújo;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.05;520.0
+PED-00953;2025-09-10;Sudeste;RJ;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-00954;2025-09-10;Sul;SC;Diego Rocha;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00955;2025-09-11;Nordeste;PE;Felipe Araújo;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00956;2025-09-11;Nordeste;CE;Gabriela Nunes;Televendas;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-00957;2025-09-11;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-00958;2025-09-11;Sudeste;MG;Ana Souza;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-00959;2025-09-11;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.15;2350.0
+PED-00960;2025-09-11;Nordeste;PE;Felipe Araújo;Televendas;Informática;Teclado Mecânico;1;389.0;0.05;210.0
+PED-00961;2025-09-12;Sudeste;SP;Carla Mendes;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-00962;2025-09-12;Nordeste;CE;Felipe Araújo;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00963;2025-09-12;Sudeste;SP;Ana Souza;E-commerce;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00964;2025-09-12;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00965;2025-09-13;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mouse sem Fio;6;149.0;0.0;62.0
+PED-00966;2025-09-13;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-00967;2025-09-13;Centro-Oeste;MS;Henrique Alves;Televendas;Móveis;Cadeira Ergonômica;1;1290.0;0.05;760.0
+PED-00968;2025-09-13;Sudeste;MG;Carla Mendes;E-commerce;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-00969;2025-09-14;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00970;2025-09-14;Sudeste;ES;Ana Souza;E-commerce;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-00971;2025-09-14;Sudeste;RJ;Ana Souza;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00972;2025-09-14;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-00973;2025-09-14;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-00974;2025-09-14;Sudeste;MG;Bruno Lima;Televendas;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-00975;2025-09-15;Sul;RS;Diego Rocha;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-00976;2025-09-15;Norte;PA;Isabela Costa;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-00977;2025-09-16;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-00978;2025-09-16;Sul;SC;Diego Rocha;Loja Física;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00979;2025-09-16;Norte;PA;Isabela Costa;E-commerce;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-00980;2025-09-16;Nordeste;BA;Felipe Araújo;Loja Física;Eletrônicos;Fone Bluetooth;2;299.0;0.0;140.0
+PED-00981;2025-09-16;Sul;PR;Diego Rocha;E-commerce;Informática;Teclado Mecânico;4;389.0;0.1;210.0
+PED-00982;2025-09-16;Sudeste;RJ;Carla Mendes;E-commerce;Móveis;Cadeira Ergonômica;2;1290.0;0.0;760.0
+PED-00983;2025-09-16;Sudeste;SP;Bruno Lima;Televendas;Eletrônicos;Fone Bluetooth;7;299.0;0.1;140.0
+PED-00984;2025-09-17;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.05;140.0
+PED-00985;2025-09-18;Nordeste;CE;Gabriela Nunes;E-commerce;Acessórios;Mochila Notebook;7;219.0;0.0;95.0
+PED-00986;2025-09-18;Norte;PA;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-00987;2025-09-18;Sul;PR;Diego Rocha;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-00988;2025-09-19;Nordeste;PE;Gabriela Nunes;Televendas;Eletrônicos;Smartphone X;3;3299.0;0.15;2350.0
+PED-00989;2025-09-19;Centro-Oeste;GO;Henrique Alves;Loja Física;Eletrônicos;Fone Bluetooth;2;299.0;0.1;140.0
+PED-00990;2025-09-19;Sul;PR;Diego Rocha;Televendas;Informática;Teclado Mecânico;5;389.0;0.0;210.0
+PED-00991;2025-09-19;Nordeste;MA;Gabriela Nunes;Televendas;Eletrodomésticos;Air Fryer 5L;1;459.0;0.1;270.0
+PED-00992;2025-09-20;Nordeste;CE;Gabriela Nunes;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-00993;2025-09-20;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-00994;2025-09-20;Sudeste;SP;Carla Mendes;E-commerce;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-00995;2025-09-20;Nordeste;BA;Gabriela Nunes;Loja Física;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-00996;2025-09-20;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-00997;2025-09-20;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.1;140.0
+PED-00998;2025-09-20;Sudeste;RJ;Bruno Lima;Loja Física;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-00999;2025-09-21;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.05;140.0
+PED-01000;2025-09-21;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-01001;2025-09-22;Sudeste;ES;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01002;2025-09-22;Norte;PA;Isabela Costa;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-01003;2025-09-22;Sudeste;ES;Bruno Lima;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-01004;2025-09-22;Nordeste;BA;Felipe Araújo;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-01005;2025-09-23;Norte;TO;Isabela Costa;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.1;270.0
+PED-01006;2025-09-23;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-01007;2025-09-23;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01008;2025-09-23;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-01009;2025-09-24;Sudeste;RJ;Bruno Lima;Loja Física;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-01010;2025-09-24;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-01011;2025-09-24;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.15;48.0
+PED-01012;2025-09-24;Norte;TO;Isabela Costa;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.15;4300.0
+PED-01013;2025-09-25;Nordeste;BA;Gabriela Nunes;Televendas;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-01014;2025-09-25;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-01015;2025-09-25;Sul;SC;Elisa Prado;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.0;760.0
+PED-01016;2025-09-26;Sudeste;SP;Bruno Lima;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.15;4300.0
+PED-01017;2025-09-26;Sudeste;RJ;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01018;2025-09-27;Sul;PR;Diego Rocha;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-01019;2025-09-27;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Air Fryer 5L;2;459.0;0.05;270.0
+PED-01020;2025-09-27;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-01021;2025-09-27;Sul;RS;Diego Rocha;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-01022;2025-09-27;Sul;RS;Diego Rocha;E-commerce;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01023;2025-09-29;Sudeste;SP;Ana Souza;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-01024;2025-09-29;Sudeste;MG;Carla Mendes;Televendas;Informática;"Monitor 27""";4;1499.0;0.15;980.0
+PED-01025;2025-09-29;Sudeste;ES;Bruno Lima;E-commerce;Acessórios;Mouse sem Fio;10;149.0;0.0;62.0
+PED-01026;2025-09-29;Norte;AM;Isabela Costa;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.1;140.0
+PED-01027;2025-09-30;Sul;RS;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;2;219.0;0.0;95.0
+PED-01028;2025-09-30;Nordeste;CE;Felipe Araújo;Televendas;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-01029;2025-09-30;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-01030;2025-09-30;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01031;2025-10-01;Centro-Oeste;MT;Henrique Alves;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-01032;2025-10-01;Sul;PR;Diego Rocha;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.0;48.0
+PED-01033;2025-10-01;Sudeste;RJ;Carla Mendes;Televendas;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01034;2025-10-02;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.15;2350.0
+PED-01035;2025-10-02;Sudeste;SP;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01036;2025-10-03;Sul;SC;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01037;2025-10-03;Sul;PR;Diego Rocha;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01038;2025-10-03;Centro-Oeste;MS;Henrique Alves;Televendas;Informática;Teclado Mecânico;1;389.0;0.05;210.0
+PED-01039;2025-10-03;Norte;AM;Isabela Costa;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-01040;2025-10-04;Sul;SC;Diego Rocha;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-01041;2025-10-04;Sudeste;RJ;Ana Souza;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-01042;2025-10-04;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01043;2025-10-04;Sudeste;SP;Bruno Lima;Loja Física;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-01044;2025-10-05;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-01045;2025-10-05;Sudeste;MG;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-01046;2025-10-05;Nordeste;BA;Felipe Araújo;Televendas;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-01047;2025-10-05;Nordeste;PE;Felipe Araújo;Loja Física;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-01048;2025-10-05;Norte;AM;Isabela Costa;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01049;2025-10-06;Sul;SC;Diego Rocha;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01050;2025-10-06;Sudeste;RJ;Ana Souza;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01051;2025-10-06;Sul;SC;Diego Rocha;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.1;48.0
+PED-01052;2025-10-07;Sudeste;ES;Ana Souza;Loja Física;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01053;2025-10-07;Sudeste;RJ;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-01054;2025-10-07;Sudeste;ES;Carla Mendes;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-01055;2025-10-08;Sudeste;SP;Ana Souza;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.15;540.0
+PED-01056;2025-10-08;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-01057;2025-10-08;Nordeste;BA;Felipe Araújo;Televendas;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01058;2025-10-08;Sudeste;MG;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.15;520.0
+PED-01059;2025-10-09;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Mouse sem Fio;10;149.0;0.0;62.0
+PED-01060;2025-10-09;Sul;SC;Diego Rocha;Televendas;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-01061;2025-10-10;Norte;AM;Isabela Costa;Televendas;Acessórios;Mochila Notebook;1;219.0;0.1;95.0
+PED-01062;2025-10-10;Nordeste;CE;Gabriela Nunes;E-commerce;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-01063;2025-10-10;Sudeste;SP;Bruno Lima;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-01064;2025-10-10;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01065;2025-10-11;Nordeste;CE;Felipe Araújo;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01066;2025-10-11;Centro-Oeste;MT;Henrique Alves;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-01067;2025-10-12;Sul;RS;Diego Rocha;E-commerce;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-01068;2025-10-12;Centro-Oeste;DF;Henrique Alves;E-commerce;Acessórios;Mouse sem Fio;7;149.0;0.0;62.0
+PED-01069;2025-10-12;Sudeste;ES;Ana Souza;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.05;48.0
+PED-01070;2025-10-13;Sudeste;MG;Carla Mendes;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-01071;2025-10-13;Sudeste;ES;Ana Souza;E-commerce;Móveis;Cadeira Ergonômica;1;1290.0;0.15;760.0
+PED-01072;2025-10-13;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.0;140.0
+PED-01073;2025-10-13;Sudeste;SP;Ana Souza;E-commerce;Informática;Teclado Mecânico;6;389.0;0.05;210.0
+PED-01074;2025-10-14;Sul;PR;Diego Rocha;E-commerce;Informática;Teclado Mecânico;3;389.0;0.1;210.0
+PED-01075;2025-10-14;Sudeste;SP;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.1;520.0
+PED-01076;2025-10-14;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01077;2025-10-14;Sul;RS;Elisa Prado;Loja Física;Acessórios;Mochila Notebook;1;219.0;0.0;95.0
+PED-01078;2025-10-14;Norte;PA;Isabela Costa;E-commerce;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-01079;2025-10-14;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01080;2025-10-14;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-01081;2025-10-15;Nordeste;CE;Felipe Araújo;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01082;2025-10-15;Sudeste;ES;Carla Mendes;E-commerce;Acessórios;Mouse sem Fio;2;149.0;0.05;62.0
+PED-01083;2025-10-15;Sul;RS;Diego Rocha;E-commerce;Acessórios;Mouse sem Fio;4;149.0;0.15;62.0
+PED-01084;2025-10-15;Sudeste;ES;Bruno Lima;E-commerce;Informática;"Monitor 27""";2;1499.0;0.15;980.0
+PED-01085;2025-10-15;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Mouse sem Fio;1;149.0;0.05;62.0
+PED-01086;2025-10-16;Centro-Oeste;MS;Henrique Alves;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-01087;2025-10-16;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.1;520.0
+PED-01088;2025-10-16;Sudeste;RJ;Carla Mendes;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-01089;2025-10-16;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-01090;2025-10-17;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;Teclado Mecânico;6;389.0;0.15;210.0
+PED-01091;2025-10-17;Centro-Oeste;MS;Henrique Alves;Loja Física;Móveis;Cadeira Ergonômica;2;1290.0;0.0;760.0
+PED-01092;2025-10-17;Nordeste;PE;Felipe Araújo;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.05;520.0
+PED-01093;2025-10-18;Norte;AM;Isabela Costa;E-commerce;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-01094;2025-10-18;Sudeste;ES;Ana Souza;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01095;2025-10-18;Sudeste;RJ;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-01096;2025-10-18;Norte;TO;Isabela Costa;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-01097;2025-10-18;Sudeste;RJ;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-01098;2025-10-18;Centro-Oeste;GO;Henrique Alves;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-01099;2025-10-18;Sudeste;RJ;Carla Mendes;Televendas;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-01100;2025-10-18;Sudeste;SP;Bruno Lima;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.05;760.0
+PED-01101;2025-10-18;Sudeste;ES;Bruno Lima;Loja Física;Informática;"Monitor 27""";1;1499.0;0.05;980.0
+PED-01102;2025-10-19;Norte;TO;Isabela Costa;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01103;2025-10-19;Norte;PA;Isabela Costa;Televendas;Móveis;Mesa de Escritório;2;899.0;0.05;540.0
+PED-01104;2025-10-19;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-01105;2025-10-19;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-01106;2025-10-19;Sul;RS;Elisa Prado;Loja Física;Móveis;Cadeira Ergonômica;4;1290.0;0.05;760.0
+PED-01107;2025-10-19;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-01108;2025-10-19;Sudeste;ES;Carla Mendes;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.0;95.0
+PED-01109;2025-10-20;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-01110;2025-10-20;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-01111;2025-10-20;Centro-Oeste;MS;Henrique Alves;Loja Física;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01112;2025-10-21;Centro-Oeste;MS;Henrique Alves;Loja Física;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-01113;2025-10-21;Sudeste;MG;Carla Mendes;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.05;270.0
+PED-01114;2025-10-22;Sudeste;ES;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-01115;2025-10-22;Sul;SC;Diego Rocha;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.1;3150.0
+PED-01116;2025-10-22;Sudeste;SP;Ana Souza;E-commerce;Acessórios;Mochila Notebook;5;219.0;0.05;95.0
+PED-01117;2025-10-23;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;1;299.0;0.05;140.0
+PED-01118;2025-10-23;Sudeste;MG;Ana Souza;E-commerce;Acessórios;Mochila Notebook;2;219.0;0.0;95.0
+PED-01119;2025-10-23;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-01120;2025-10-24;Norte;AM;Isabela Costa;Loja Física;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-01121;2025-10-24;Sudeste;RJ;Ana Souza;Televendas;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-01122;2025-10-24;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-01123;2025-10-24;Sul;RS;Diego Rocha;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01124;2025-10-24;Sul;PR;Elisa Prado;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-01125;2025-10-25;Sudeste;SP;Carla Mendes;Loja Física;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-01126;2025-10-25;Sudeste;ES;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-01127;2025-10-25;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-01128;2025-10-25;Sudeste;MG;Bruno Lima;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-01129;2025-10-25;Sudeste;SP;Bruno Lima;E-commerce;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-01130;2025-10-26;Sul;PR;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-01131;2025-10-26;Norte;PA;Isabela Costa;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-01132;2025-10-27;Centro-Oeste;MS;Henrique Alves;Loja Física;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-01133;2025-10-27;Sudeste;RJ;Ana Souza;Televendas;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-01134;2025-10-27;Sul;PR;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;1;219.0;0.15;95.0
+PED-01135;2025-10-27;Sudeste;MG;Bruno Lima;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-01136;2025-10-27;Nordeste;PE;Gabriela Nunes;E-commerce;Acessórios;Carregador Turbo;6;129.0;0.0;48.0
+PED-01137;2025-10-27;Centro-Oeste;MT;Henrique Alves;Loja Física;Acessórios;Carregador Turbo;3;129.0;0.0;48.0
+PED-01138;2025-10-28;Sudeste;RJ;Carla Mendes;Loja Física;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01139;2025-10-28;Nordeste;MA;Felipe Araújo;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-01140;2025-10-28;Norte;TO;Isabela Costa;Televendas;Eletrodomésticos;Air Fryer 5L;4;459.0;0.0;270.0
+PED-01141;2025-10-28;Sul;PR;Elisa Prado;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-01142;2025-10-29;Sudeste;SP;Carla Mendes;Loja Física;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-01143;2025-10-29;Sudeste;SP;Ana Souza;Loja Física;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01144;2025-10-29;Nordeste;CE;Felipe Araújo;E-commerce;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-01145;2025-10-29;Sul;RS;Elisa Prado;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01146;2025-10-30;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01147;2025-10-30;Sudeste;MG;Ana Souza;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-01148;2025-10-31;Sudeste;MG;Ana Souza;Loja Física;Informática;Teclado Mecânico;5;389.0;0.1;210.0
+PED-01149;2025-10-31;Sudeste;RJ;Bruno Lima;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01150;2025-10-31;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;Fone Bluetooth;7;299.0;0.1;140.0
+PED-01151;2025-10-31;Nordeste;PE;Felipe Araújo;Televendas;Acessórios;Mochila Notebook;4;219.0;0.1;95.0
+PED-01152;2025-10-31;Sudeste;ES;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01153;2025-11-01;Sudeste;MG;Carla Mendes;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01154;2025-11-01;Centro-Oeste;MS;Henrique Alves;Loja Física;Acessórios;Mochila Notebook;4;219.0;0.1;95.0
+PED-01155;2025-11-01;Sudeste;MG;Carla Mendes;Loja Física;Acessórios;Mouse sem Fio;3;149.0;0.0;62.0
+PED-01156;2025-11-01;Nordeste;CE;Gabriela Nunes;Loja Física;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.1;3150.0
+PED-01157;2025-11-01;Sudeste;MG;Carla Mendes;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-01158;2025-11-01;Sudeste;SP;Ana Souza;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-01159;2025-11-01;Norte;AM;Isabela Costa;Loja Física;Acessórios;Mochila Notebook;3;219.0;0.1;95.0
+PED-01160;2025-11-02;Centro-Oeste;MT;Henrique Alves;Loja Física;Móveis;Mesa de Escritório;2;899.0;0.05;540.0
+PED-01161;2025-11-02;Sudeste;SP;Carla Mendes;E-commerce;Informática;Teclado Mecânico;1;389.0;0.1;210.0
+PED-01162;2025-11-02;Sul;RS;Diego Rocha;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-01163;2025-11-03;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01164;2025-11-03;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-01165;2025-11-03;Sudeste;RJ;Bruno Lima;Loja Física;Informática;"Monitor 27""";1;1499.0;0.15;980.0
+PED-01166;2025-11-03;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-01167;2025-11-03;Norte;TO;Isabela Costa;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-01168;2025-11-03;Norte;PA;Isabela Costa;E-commerce;Acessórios;Mochila Notebook;4;219.0;0.05;95.0
+PED-01169;2025-11-03;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-01170;2025-11-04;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01171;2025-11-04;Centro-Oeste;MS;Henrique Alves;E-commerce;Informática;Teclado Mecânico;3;389.0;0.1;210.0
+PED-01172;2025-11-04;Sul;RS;Elisa Prado;E-commerce;Acessórios;Mochila Notebook;7;219.0;0.0;95.0
+PED-01173;2025-11-04;Nordeste;BA;Gabriela Nunes;Loja Física;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-01174;2025-11-04;Nordeste;PE;Gabriela Nunes;Loja Física;Móveis;Estante Modular;3;649.0;0.1;380.0
+PED-01175;2025-11-05;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01176;2025-11-05;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01177;2025-11-05;Sudeste;RJ;Ana Souza;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-01178;2025-11-05;Sudeste;MG;Bruno Lima;Loja Física;Acessórios;Mochila Notebook;7;219.0;0.1;95.0
+PED-01179;2025-11-05;Sul;RS;Diego Rocha;Televendas;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01180;2025-11-05;Sudeste;MG;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;6;219.0;0.1;95.0
+PED-01181;2025-11-05;Sudeste;SP;Ana Souza;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01182;2025-11-05;Sul;SC;Elisa Prado;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.1;540.0
+PED-01183;2025-11-05;Nordeste;CE;Felipe Araújo;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01184;2025-11-05;Norte;AM;Isabela Costa;Loja Física;Acessórios;Mochila Notebook;5;219.0;0.05;95.0
+PED-01185;2025-11-05;Sudeste;SP;Carla Mendes;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.1;270.0
+PED-01186;2025-11-06;Sudeste;MG;Bruno Lima;E-commerce;Informática;Teclado Mecânico;3;389.0;0.0;210.0
+PED-01187;2025-11-06;Nordeste;BA;Gabriela Nunes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01188;2025-11-07;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-01189;2025-11-07;Sudeste;RJ;Carla Mendes;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-01190;2025-11-07;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.1;140.0
+PED-01191;2025-11-07;Nordeste;CE;Felipe Araújo;Loja Física;Informática;Teclado Mecânico;2;389.0;0.15;210.0
+PED-01192;2025-11-07;Sudeste;RJ;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01193;2025-11-07;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.1;140.0
+PED-01194;2025-11-08;Sudeste;ES;Bruno Lima;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-01195;2025-11-08;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01196;2025-11-08;Sul;PR;Diego Rocha;Loja Física;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-01197;2025-11-08;Sul;PR;Diego Rocha;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01198;2025-11-08;Sudeste;ES;Bruno Lima;Televendas;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.1;520.0
+PED-01199;2025-11-08;Nordeste;MA;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-01200;2025-11-08;Sudeste;RJ;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.15;520.0
+PED-01201;2025-11-09;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-01202;2025-11-09;Sul;RS;Diego Rocha;E-commerce;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-01203;2025-11-09;Sudeste;ES;Bruno Lima;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01204;2025-11-09;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01205;2025-11-09;Sudeste;MG;Ana Souza;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01206;2025-11-10;Sudeste;MG;Bruno Lima;Televendas;Informática;Teclado Mecânico;4;389.0;0.05;210.0
+PED-01207;2025-11-10;Sul;SC;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-01208;2025-11-10;Sudeste;ES;Carla Mendes;Televendas;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01209;2025-11-10;Sul;SC;Diego Rocha;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01210;2025-11-11;Sudeste;ES;Bruno Lima;E-commerce;Móveis;Estante Modular;2;649.0;0.05;380.0
+PED-01211;2025-11-11;Sudeste;RJ;Bruno Lima;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01212;2025-11-11;Centro-Oeste;DF;Henrique Alves;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01213;2025-11-12;Norte;TO;Isabela Costa;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.05;3150.0
+PED-01214;2025-11-12;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.1;270.0
+PED-01215;2025-11-12;Sudeste;MG;Bruno Lima;Televendas;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01216;2025-11-12;Centro-Oeste;DF;Henrique Alves;E-commerce;Móveis;Estante Modular;2;649.0;0.0;380.0
+PED-01217;2025-11-12;Norte;TO;Isabela Costa;E-commerce;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-01218;2025-11-12;Sul;SC;Diego Rocha;E-commerce;Informática;Teclado Mecânico;6;389.0;0.1;210.0
+PED-01219;2025-11-12;Sudeste;RJ;Ana Souza;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-01220;2025-11-12;Sudeste;ES;Bruno Lima;Loja Física;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01221;2025-11-12;Norte;TO;Isabela Costa;Televendas;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01222;2025-11-12;Sudeste;MG;Bruno Lima;Televendas;Acessórios;Mochila Notebook;7;219.0;0.15;95.0
+PED-01223;2025-11-13;Nordeste;PE;Felipe Araújo;E-commerce;Informática;Teclado Mecânico;4;389.0;0.1;210.0
+PED-01224;2025-11-13;Sudeste;SP;Bruno Lima;Loja Física;Eletrodomésticos;Air Fryer 5L;5;459.0;0.1;270.0
+PED-01225;2025-11-13;Sudeste;SP;Bruno Lima;E-commerce;Móveis;Estante Modular;3;649.0;0.05;380.0
+PED-01226;2025-11-13;Sul;RS;Diego Rocha;Televendas;Móveis;Cadeira Ergonômica;4;1290.0;0.15;760.0
+PED-01227;2025-11-13;Centro-Oeste;DF;Henrique Alves;Televendas;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-01228;2025-11-14;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.0;2350.0
+PED-01229;2025-11-14;Sudeste;RJ;Carla Mendes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01230;2025-11-14;Centro-Oeste;GO;Henrique Alves;Televendas;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-01231;2025-11-14;Sul;RS;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;4;219.0;0.1;95.0
+PED-01232;2025-11-14;Sudeste;RJ;Carla Mendes;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01233;2025-11-14;Sudeste;MG;Ana Souza;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.1;540.0
+PED-01234;2025-11-15;Nordeste;MA;Felipe Araújo;Televendas;Eletrônicos;Fone Bluetooth;4;299.0;0.1;140.0
+PED-01235;2025-11-15;Nordeste;MA;Gabriela Nunes;Televendas;Eletrodomésticos;Air Fryer 5L;5;459.0;0.1;270.0
+PED-01236;2025-11-16;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-01237;2025-11-16;Nordeste;PE;Gabriela Nunes;Televendas;Eletrônicos;Fone Bluetooth;5;299.0;0.1;140.0
+PED-01238;2025-11-16;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01239;2025-11-16;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-01240;2025-11-17;Sul;PR;Elisa Prado;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.1;4300.0
+PED-01241;2025-11-17;Centro-Oeste;DF;Henrique Alves;Loja Física;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-01242;2025-11-17;Sudeste;MG;Bruno Lima;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.15;4300.0
+PED-01243;2025-11-17;Centro-Oeste;GO;Henrique Alves;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.05;2700.0
+PED-01244;2025-11-17;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01245;2025-11-17;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01246;2025-11-17;Sul;RS;Elisa Prado;E-commerce;Informática;Teclado Mecânico;5;389.0;0.1;210.0
+PED-01247;2025-11-17;Sul;PR;Elisa Prado;Loja Física;Eletrodomésticos;Air Fryer 5L;4;459.0;0.1;270.0
+PED-01248;2025-11-18;Nordeste;MA;Felipe Araújo;E-commerce;Eletrodomésticos;Air Fryer 5L;2;459.0;0.1;270.0
+PED-01249;2025-11-18;Sudeste;ES;Carla Mendes;Televendas;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01250;2025-11-18;Centro-Oeste;GO;Henrique Alves;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01251;2025-11-18;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.1;140.0
+PED-01252;2025-11-18;Nordeste;BA;Felipe Araújo;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.15;520.0
+PED-01253;2025-11-19;Sul;SC;Elisa Prado;E-commerce;Acessórios;Carregador Turbo;7;129.0;0.05;48.0
+PED-01254;2025-11-19;Sul;PR;Diego Rocha;E-commerce;Acessórios;Carregador Turbo;7;129.0;0.0;48.0
+PED-01255;2025-11-19;Sul;SC;Diego Rocha;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01256;2025-11-19;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.1;270.0
+PED-01257;2025-11-19;Norte;PA;Isabela Costa;Loja Física;Acessórios;Mouse sem Fio;10;149.0;0.1;62.0
+PED-01258;2025-11-19;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.1;140.0
+PED-01259;2025-11-19;Centro-Oeste;MT;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01260;2025-11-20;Nordeste;BA;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.1;140.0
+PED-01261;2025-11-20;Sudeste;RJ;Bruno Lima;Televendas;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-01262;2025-11-20;Nordeste;PE;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.15;4300.0
+PED-01263;2025-11-20;Sul;SC;Elisa Prado;E-commerce;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.0;520.0
+PED-01264;2025-11-20;Sul;RS;Elisa Prado;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-01265;2025-11-20;Sul;SC;Diego Rocha;Loja Física;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01266;2025-11-20;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.15;2700.0
+PED-01267;2025-11-21;Centro-Oeste;MT;Henrique Alves;Loja Física;Acessórios;Mochila Notebook;8;219.0;0.05;95.0
+PED-01268;2025-11-21;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.1;3150.0
+PED-01269;2025-11-21;Sudeste;SP;Carla Mendes;E-commerce;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-01270;2025-11-21;Nordeste;MA;Felipe Araújo;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01271;2025-11-21;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01272;2025-11-21;Norte;AM;Isabela Costa;E-commerce;Acessórios;Mochila Notebook;2;219.0;0.1;95.0
+PED-01273;2025-11-22;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01274;2025-11-22;Norte;PA;Isabela Costa;Loja Física;Acessórios;Carregador Turbo;8;129.0;0.1;48.0
+PED-01275;2025-11-22;Sul;PR;Elisa Prado;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.1;2350.0
+PED-01276;2025-11-22;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-01277;2025-11-22;Sudeste;ES;Carla Mendes;Televendas;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01278;2025-11-22;Sul;PR;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-01279;2025-11-22;Centro-Oeste;MS;Henrique Alves;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.1;540.0
+PED-01280;2025-11-23;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01281;2025-11-23;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01282;2025-11-24;Sudeste;RJ;Ana Souza;E-commerce;Acessórios;Mochila Notebook;1;219.0;0.1;95.0
+PED-01283;2025-11-24;Sul;PR;Elisa Prado;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-01284;2025-11-24;Sudeste;MG;Bruno Lima;Televendas;Eletrodomésticos;Air Fryer 5L;3;459.0;0.1;270.0
+PED-01285;2025-11-24;Sudeste;MG;Carla Mendes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01286;2025-11-24;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.1;3150.0
+PED-01287;2025-11-25;Sul;SC;Diego Rocha;E-commerce;Eletrônicos;Fone Bluetooth;3;299.0;0.1;140.0
+PED-01288;2025-11-25;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;"Monitor 27""";1;1499.0;0.15;980.0
+PED-01289;2025-11-25;Nordeste;BA;Felipe Araújo;Televendas;Acessórios;Mouse sem Fio;6;149.0;0.1;62.0
+PED-01290;2025-11-25;Sudeste;ES;Ana Souza;E-commerce;Acessórios;Carregador Turbo;6;129.0;0.1;48.0
+PED-01291;2025-11-25;Centro-Oeste;GO;Henrique Alves;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.1;270.0
+PED-01292;2025-11-26;Nordeste;BA;Felipe Araújo;Loja Física;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-01293;2025-11-26;Centro-Oeste;DF;Henrique Alves;Televendas;Informática;Teclado Mecânico;5;389.0;0.1;210.0
+PED-01294;2025-11-27;Nordeste;MA;Felipe Araújo;Televendas;Acessórios;Mouse sem Fio;6;149.0;0.05;62.0
+PED-01295;2025-11-27;Sudeste;RJ;Carla Mendes;Televendas;Informática;Teclado Mecânico;3;389.0;0.1;210.0
+PED-01296;2025-11-27;Sul;SC;Diego Rocha;E-commerce;Acessórios;Mochila Notebook;2;219.0;0.1;95.0
+PED-01297;2025-11-27;Sudeste;RJ;Ana Souza;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01298;2025-11-27;Nordeste;CE;Gabriela Nunes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01299;2025-11-27;Centro-Oeste;DF;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01300;2025-11-27;Norte;PA;Isabela Costa;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.0;760.0
+PED-01301;2025-11-28;Nordeste;MA;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.1;2350.0
+PED-01302;2025-11-28;Sul;SC;Diego Rocha;Loja Física;Eletrônicos;Fone Bluetooth;7;299.0;0.1;140.0
+PED-01303;2025-11-28;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-01304;2025-11-29;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01305;2025-11-29;Sul;RS;Elisa Prado;Loja Física;Informática;"Monitor 27""";1;1499.0;0.1;980.0
+PED-01306;2025-11-29;Sudeste;MG;Bruno Lima;E-commerce;Móveis;Estante Modular;3;649.0;0.1;380.0
+PED-01307;2025-11-29;Norte;AM;Isabela Costa;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01308;2025-11-29;Centro-Oeste;GO;Henrique Alves;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.0;2350.0
+PED-01309;2025-11-29;Nordeste;PE;Gabriela Nunes;Televendas;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01310;2025-11-30;Sudeste;SP;Carla Mendes;E-commerce;Acessórios;Carregador Turbo;1;129.0;0.0;48.0
+PED-01311;2025-11-30;Sul;PR;Elisa Prado;Loja Física;Eletrônicos;Fone Bluetooth;6;299.0;0.1;140.0
+PED-01312;2025-11-30;Sudeste;MG;Bruno Lima;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.1;3150.0
+PED-01313;2025-11-30;Norte;TO;Isabela Costa;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01314;2025-12-01;Sudeste;ES;Ana Souza;Loja Física;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-01315;2025-12-01;Nordeste;BA;Gabriela Nunes;Loja Física;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01316;2025-12-01;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.05;140.0
+PED-01317;2025-12-01;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Fone Bluetooth;1;299.0;0.0;140.0
+PED-01318;2025-12-01;Sudeste;SP;Carla Mendes;Televendas;Eletrônicos;Smartphone X;2;3299.0;0.15;2350.0
+PED-01319;2025-12-01;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-01320;2025-12-02;Centro-Oeste;DF;Henrique Alves;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-01321;2025-12-02;Sul;SC;Diego Rocha;E-commerce;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-01322;2025-12-02;Sudeste;ES;Bruno Lima;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-01323;2025-12-02;Sudeste;MG;Bruno Lima;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-01324;2025-12-02;Sudeste;ES;Bruno Lima;E-commerce;Acessórios;Mouse sem Fio;10;149.0;0.1;62.0
+PED-01325;2025-12-02;Norte;AM;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-01326;2025-12-03;Sudeste;ES;Bruno Lima;Televendas;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-01327;2025-12-03;Sudeste;RJ;Bruno Lima;Loja Física;Informática;Notebook Pro 14;1;5899.0;0.05;4300.0
+PED-01328;2025-12-03;Sudeste;RJ;Ana Souza;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01329;2025-12-03;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;7;299.0;0.1;140.0
+PED-01330;2025-12-04;Sul;PR;Elisa Prado;Loja Física;Acessórios;Mochila Notebook;7;219.0;0.0;95.0
+PED-01331;2025-12-04;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-01332;2025-12-04;Sudeste;MG;Bruno Lima;Loja Física;Informática;"Monitor 27""";4;1499.0;0.1;980.0
+PED-01333;2025-12-04;Nordeste;PE;Felipe Araújo;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.1;140.0
+PED-01334;2025-12-04;Sudeste;RJ;Ana Souza;E-commerce;Informática;"Monitor 27""";1;1499.0;0.05;980.0
+PED-01335;2025-12-05;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-01336;2025-12-05;Sudeste;ES;Carla Mendes;Loja Física;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-01337;2025-12-05;Sudeste;RJ;Ana Souza;E-commerce;Informática;Teclado Mecânico;3;389.0;0.05;210.0
+PED-01338;2025-12-05;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01339;2025-12-05;Sudeste;MG;Carla Mendes;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-01340;2025-12-05;Centro-Oeste;MS;Henrique Alves;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-01341;2025-12-05;Norte;TO;Isabela Costa;E-commerce;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-01342;2025-12-06;Sudeste;ES;Ana Souza;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.05;2350.0
+PED-01343;2025-12-06;Sul;RS;Diego Rocha;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01344;2025-12-06;Sudeste;RJ;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01345;2025-12-06;Sudeste;MG;Bruno Lima;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01346;2025-12-07;Centro-Oeste;MT;Henrique Alves;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-01347;2025-12-07;Sul;PR;Diego Rocha;E-commerce;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-01348;2025-12-07;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01349;2025-12-07;Sudeste;RJ;Ana Souza;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-01350;2025-12-07;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-01351;2025-12-07;Centro-Oeste;MT;Henrique Alves;E-commerce;Informática;Teclado Mecânico;6;389.0;0.15;210.0
+PED-01352;2025-12-08;Norte;AM;Isabela Costa;Televendas;Acessórios;Mouse sem Fio;1;149.0;0.0;62.0
+PED-01353;2025-12-08;Nordeste;PE;Felipe Araújo;Televendas;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01354;2025-12-09;Norte;TO;Isabela Costa;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01355;2025-12-09;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.0;3150.0
+PED-01356;2025-12-09;Sudeste;RJ;Bruno Lima;Televendas;Acessórios;Mouse sem Fio;2;149.0;0.0;62.0
+PED-01357;2025-12-09;Norte;AM;Isabela Costa;E-commerce;Móveis;Estante Modular;2;649.0;0.05;380.0
+PED-01358;2025-12-09;Nordeste;BA;Gabriela Nunes;Televendas;Móveis;Estante Modular;3;649.0;0.0;380.0
+PED-01359;2025-12-09;Nordeste;MA;Felipe Araújo;Televendas;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-01360;2025-12-09;Norte;TO;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-01361;2025-12-10;Sudeste;RJ;Carla Mendes;Loja Física;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01362;2025-12-10;Nordeste;MA;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-01363;2025-12-10;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.05;3150.0
+PED-01364;2025-12-10;Sudeste;RJ;Ana Souza;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.05;540.0
+PED-01365;2025-12-10;Nordeste;PE;Felipe Araújo;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.05;4300.0
+PED-01366;2025-12-10;Norte;TO;Isabela Costa;E-commerce;Acessórios;Mouse sem Fio;9;149.0;0.0;62.0
+PED-01367;2025-12-10;Sul;SC;Elisa Prado;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-01368;2025-12-10;Nordeste;CE;Felipe Araújo;Loja Física;Acessórios;Mouse sem Fio;3;149.0;0.0;62.0
+PED-01369;2025-12-11;Sudeste;SP;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;6;299.0;0.15;140.0
+PED-01370;2025-12-11;Sudeste;ES;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-01371;2025-12-11;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01372;2025-12-11;Sul;PR;Diego Rocha;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.05;520.0
+PED-01373;2025-12-11;Sul;RS;Diego Rocha;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.05;2350.0
+PED-01374;2025-12-12;Sudeste;ES;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;1;299.0;0.15;140.0
+PED-01375;2025-12-12;Sudeste;ES;Carla Mendes;E-commerce;Móveis;Estante Modular;3;649.0;0.05;380.0
+PED-01376;2025-12-12;Sudeste;SP;Carla Mendes;Loja Física;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01377;2025-12-13;Sudeste;SP;Ana Souza;E-commerce;Acessórios;Mouse sem Fio;10;149.0;0.05;62.0
+PED-01378;2025-12-13;Nordeste;CE;Felipe Araújo;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.15;2350.0
+PED-01379;2025-12-13;Sudeste;RJ;Ana Souza;E-commerce;Acessórios;Mouse sem Fio;6;149.0;0.15;62.0
+PED-01380;2025-12-13;Norte;TO;Isabela Costa;E-commerce;Móveis;Estante Modular;3;649.0;0.1;380.0
+PED-01381;2025-12-13;Sudeste;ES;Bruno Lima;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.15;760.0
+PED-01382;2025-12-13;Sul;RS;Diego Rocha;Loja Física;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-01383;2025-12-14;Sudeste;SP;Ana Souza;Televendas;Informática;"Monitor 27""";1;1499.0;0.05;980.0
+PED-01384;2025-12-15;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";2;3599.0;0.0;2700.0
+PED-01385;2025-12-15;Centro-Oeste;MT;Henrique Alves;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.1;95.0
+PED-01386;2025-12-15;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-01387;2025-12-15;Norte;PA;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;2;129.0;0.05;48.0
+PED-01388;2025-12-15;Sul;SC;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;2;219.0;0.0;95.0
+PED-01389;2025-12-15;Sudeste;RJ;Carla Mendes;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.1;3150.0
+PED-01390;2025-12-15;Nordeste;MA;Gabriela Nunes;Televendas;Eletrônicos;"Smart TV 55""";2;3599.0;0.1;2700.0
+PED-01391;2025-12-16;Sul;RS;Elisa Prado;Televendas;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-01392;2025-12-16;Sudeste;SP;Ana Souza;E-commerce;Informática;"Monitor 27""";4;1499.0;0.05;980.0
+PED-01393;2025-12-16;Nordeste;MA;Gabriela Nunes;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01394;2025-12-16;Norte;AM;Isabela Costa;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-01395;2025-12-16;Sudeste;SP;Carla Mendes;Loja Física;Móveis;Cadeira Ergonômica;4;1290.0;0.1;760.0
+PED-01396;2025-12-16;Sudeste;SP;Ana Souza;Televendas;Informática;"Monitor 27""";3;1499.0;0.0;980.0
+PED-01397;2025-12-16;Nordeste;PE;Gabriela Nunes;Televendas;Informática;Teclado Mecânico;2;389.0;0.0;210.0
+PED-01398;2025-12-16;Norte;AM;Isabela Costa;Loja Física;Informática;"Monitor 27""";4;1499.0;0.0;980.0
+PED-01399;2025-12-16;Sudeste;SP;Ana Souza;E-commerce;Acessórios;Carregador Turbo;3;129.0;0.0;48.0
+PED-01400;2025-12-16;Sudeste;MG;Carla Mendes;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01401;2025-12-17;Sul;PR;Diego Rocha;Televendas;Móveis;Mesa de Escritório;2;899.0;0.0;540.0
+PED-01402;2025-12-17;Sul;PR;Elisa Prado;Televendas;Eletrodomésticos;Air Fryer 5L;2;459.0;0.1;270.0
+PED-01403;2025-12-17;Sudeste;SP;Ana Souza;Televendas;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01404;2025-12-17;Sudeste;ES;Ana Souza;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.05;140.0
+PED-01405;2025-12-17;Sudeste;SP;Bruno Lima;Loja Física;Informática;Teclado Mecânico;5;389.0;0.05;210.0
+PED-01406;2025-12-18;Sudeste;ES;Ana Souza;Televendas;Informática;Notebook Pro 14;2;5899.0;0.05;4300.0
+PED-01407;2025-12-18;Sul;PR;Diego Rocha;Loja Física;Acessórios;Mochila Notebook;3;219.0;0.0;95.0
+PED-01408;2025-12-18;Sul;PR;Diego Rocha;Loja Física;Eletrodomésticos;Air Fryer 5L;5;459.0;0.05;270.0
+PED-01409;2025-12-18;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;3;3299.0;0.0;2350.0
+PED-01410;2025-12-18;Sul;RS;Elisa Prado;Loja Física;Eletrodomésticos;Geladeira Frost Free;2;4199.0;0.0;3150.0
+PED-01411;2025-12-18;Norte;AM;Isabela Costa;E-commerce;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-01412;2025-12-19;Sul;SC;Diego Rocha;E-commerce;Informática;"Monitor 27""";2;1499.0;0.0;980.0
+PED-01413;2025-12-19;Sul;PR;Elisa Prado;E-commerce;Acessórios;Mochila Notebook;8;219.0;0.0;95.0
+PED-01414;2025-12-19;Sudeste;SP;Bruno Lima;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.0;4300.0
+PED-01415;2025-12-19;Sul;SC;Elisa Prado;E-commerce;Acessórios;Carregador Turbo;5;129.0;0.0;48.0
+PED-01416;2025-12-19;Sul;SC;Elisa Prado;Loja Física;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.1;520.0
+PED-01417;2025-12-20;Sul;RS;Diego Rocha;E-commerce;Móveis;Cadeira Ergonômica;3;1290.0;0.1;760.0
+PED-01418;2025-12-20;Sudeste;SP;Carla Mendes;E-commerce;Móveis;Estante Modular;1;649.0;0.05;380.0
+PED-01419;2025-12-20;Sudeste;ES;Ana Souza;Televendas;Acessórios;Mochila Notebook;2;219.0;0.05;95.0
+PED-01420;2025-12-20;Sudeste;SP;Carla Mendes;E-commerce;Eletrodomésticos;Micro-ondas 30L;2;749.0;0.0;520.0
+PED-01421;2025-12-20;Norte;PA;Isabela Costa;E-commerce;Acessórios;Carregador Turbo;8;129.0;0.0;48.0
+PED-01422;2025-12-20;Nordeste;BA;Gabriela Nunes;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-01423;2025-12-21;Nordeste;PE;Gabriela Nunes;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01424;2025-12-21;Sul;SC;Elisa Prado;E-commerce;Eletrodomésticos;Air Fryer 5L;4;459.0;0.05;270.0
+PED-01425;2025-12-21;Sul;RS;Elisa Prado;E-commerce;Informática;Notebook Pro 14;1;5899.0;0.15;4300.0
+PED-01426;2025-12-21;Nordeste;MA;Felipe Araújo;Loja Física;Acessórios;Carregador Turbo;2;129.0;0.0;48.0
+PED-01427;2025-12-21;Nordeste;BA;Gabriela Nunes;Loja Física;Eletrodomésticos;Air Fryer 5L;3;459.0;0.0;270.0
+PED-01428;2025-12-21;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01429;2025-12-22;Nordeste;MA;Gabriela Nunes;Loja Física;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-01430;2025-12-22;Sudeste;RJ;Carla Mendes;Loja Física;Informática;"Monitor 27""";3;1499.0;0.1;980.0
+PED-01431;2025-12-22;Nordeste;PE;Felipe Araújo;Loja Física;Eletrodomésticos;Air Fryer 5L;4;459.0;0.15;270.0
+PED-01432;2025-12-22;Nordeste;MA;Gabriela Nunes;E-commerce;Informática;Teclado Mecânico;1;389.0;0.05;210.0
+PED-01433;2025-12-22;Sudeste;ES;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.05;140.0
+PED-01434;2025-12-22;Sul;SC;Diego Rocha;E-commerce;Informática;Teclado Mecânico;4;389.0;0.0;210.0
+PED-01435;2025-12-22;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-01436;2025-12-22;Sudeste;MG;Carla Mendes;E-commerce;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-01437;2025-12-23;Sudeste;MG;Ana Souza;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-01438;2025-12-23;Centro-Oeste;MT;Henrique Alves;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-01439;2025-12-23;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
+PED-01440;2025-12-23;Norte;PA;Isabela Costa;E-commerce;Móveis;Cadeira Ergonômica;4;1290.0;0.05;760.0
+PED-01441;2025-12-23;Sudeste;SP;Carla Mendes;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-01442;2025-12-23;Sudeste;ES;Bruno Lima;E-commerce;Informática;"Monitor 27""";2;1499.0;0.1;980.0
+PED-01443;2025-12-24;Sudeste;MG;Bruno Lima;Loja Física;Eletrônicos;Fone Bluetooth;5;299.0;0.0;140.0
+PED-01444;2025-12-24;Nordeste;PE;Felipe Araújo;E-commerce;Móveis;Mesa de Escritório;1;899.0;0.0;540.0
+PED-01445;2025-12-24;Nordeste;PE;Gabriela Nunes;Loja Física;Eletrônicos;Smartphone X;1;3299.0;0.15;2350.0
+PED-01446;2025-12-24;Norte;TO;Isabela Costa;E-commerce;Acessórios;Mochila Notebook;8;219.0;0.0;95.0
+PED-01447;2025-12-24;Nordeste;BA;Gabriela Nunes;Loja Física;Informática;Notebook Pro 14;3;5899.0;0.1;4300.0
+PED-01448;2025-12-24;Sul;PR;Elisa Prado;Loja Física;Informática;Teclado Mecânico;1;389.0;0.0;210.0
+PED-01449;2025-12-25;Sudeste;RJ;Carla Mendes;Televendas;Informática;Notebook Pro 14;1;5899.0;0.0;4300.0
+PED-01450;2025-12-25;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;Fone Bluetooth;3;299.0;0.05;140.0
+PED-01451;2025-12-25;Norte;PA;Isabela Costa;Loja Física;Eletrônicos;Fone Bluetooth;4;299.0;0.15;140.0
+PED-01452;2025-12-25;Sul;SC;Diego Rocha;E-commerce;Acessórios;Mochila Notebook;6;219.0;0.0;95.0
+PED-01453;2025-12-25;Sudeste;ES;Carla Mendes;Loja Física;Eletrônicos;Fone Bluetooth;2;299.0;0.15;140.0
+PED-01454;2025-12-25;Sul;PR;Elisa Prado;Televendas;Acessórios;Carregador Turbo;4;129.0;0.0;48.0
+PED-01455;2025-12-25;Sudeste;MG;Ana Souza;Loja Física;Eletrônicos;"Smart TV 55""";1;3599.0;0.05;2700.0
+PED-01456;2025-12-25;Nordeste;CE;Felipe Araújo;E-commerce;Acessórios;Mouse sem Fio;5;149.0;0.0;62.0
+PED-01457;2025-12-25;Sul;RS;Elisa Prado;Loja Física;Eletrodomésticos;Air Fryer 5L;1;459.0;0.05;270.0
+PED-01458;2025-12-25;Sul;RS;Elisa Prado;Loja Física;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-01459;2025-12-26;Sul;RS;Elisa Prado;Televendas;Eletrodomésticos;Air Fryer 5L;2;459.0;0.0;270.0
+PED-01460;2025-12-26;Sul;SC;Diego Rocha;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.15;520.0
+PED-01461;2025-12-26;Sul;RS;Diego Rocha;Loja Física;Informática;"Monitor 27""";1;1499.0;0.15;980.0
+PED-01462;2025-12-26;Centro-Oeste;GO;Henrique Alves;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.1;4300.0
+PED-01463;2025-12-26;Sul;SC;Elisa Prado;E-commerce;Eletrônicos;Fone Bluetooth;6;299.0;0.0;140.0
+PED-01464;2025-12-26;Sudeste;ES;Carla Mendes;Loja Física;Acessórios;Mochila Notebook;1;219.0;0.0;95.0
+PED-01465;2025-12-26;Centro-Oeste;GO;Henrique Alves;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-01466;2025-12-26;Centro-Oeste;MT;Henrique Alves;E-commerce;Acessórios;Mochila Notebook;3;219.0;0.05;95.0
+PED-01467;2025-12-27;Sudeste;ES;Ana Souza;Loja Física;Móveis;Mesa de Escritório;1;899.0;0.05;540.0
+PED-01468;2025-12-27;Norte;AM;Isabela Costa;E-commerce;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-01469;2025-12-27;Sudeste;RJ;Ana Souza;E-commerce;Informática;"Monitor 27""";3;1499.0;0.05;980.0
+PED-01470;2025-12-27;Centro-Oeste;MT;Henrique Alves;E-commerce;Móveis;Estante Modular;2;649.0;0.1;380.0
+PED-01471;2025-12-27;Sul;RS;Elisa Prado;E-commerce;Informática;Teclado Mecânico;5;389.0;0.05;210.0
+PED-01472;2025-12-27;Norte;PA;Isabela Costa;Televendas;Informática;Teclado Mecânico;2;389.0;0.05;210.0
+PED-01473;2025-12-28;Centro-Oeste;MS;Henrique Alves;Loja Física;Eletrodomésticos;Micro-ondas 30L;1;749.0;0.0;520.0
+PED-01474;2025-12-28;Sudeste;MG;Ana Souza;Loja Física;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01475;2025-12-29;Sudeste;ES;Carla Mendes;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.0;2700.0
+PED-01476;2025-12-29;Sul;PR;Elisa Prado;E-commerce;Eletrônicos;"Smart TV 55""";1;3599.0;0.1;2700.0
+PED-01477;2025-12-29;Sul;RS;Elisa Prado;E-commerce;Acessórios;Mouse sem Fio;7;149.0;0.1;62.0
+PED-01478;2025-12-29;Sudeste;MG;Carla Mendes;Loja Física;Informática;Teclado Mecânico;4;389.0;0.05;210.0
+PED-01479;2025-12-29;Nordeste;MA;Felipe Araújo;Loja Física;Móveis;Cadeira Ergonômica;1;1290.0;0.0;760.0
+PED-01480;2025-12-29;Sudeste;MG;Bruno Lima;E-commerce;Móveis;Cadeira Ergonômica;1;1290.0;0.05;760.0
+PED-01481;2025-12-29;Sudeste;ES;Carla Mendes;E-commerce;Informática;"Monitor 27""";1;1499.0;0.0;980.0
+PED-01482;2025-12-29;Sudeste;RJ;Bruno Lima;E-commerce;Acessórios;Mochila Notebook;4;219.0;0.0;95.0
+PED-01483;2025-12-29;Sul;RS;Diego Rocha;Televendas;Móveis;Mesa de Escritório;3;899.0;0.0;540.0
+PED-01484;2025-12-29;Sul;PR;Elisa Prado;E-commerce;Eletrodomésticos;Air Fryer 5L;5;459.0;0.0;270.0
+PED-01485;2025-12-29;Sudeste;MG;Carla Mendes;Loja Física;Informática;Teclado Mecânico;5;389.0;0.05;210.0
+PED-01486;2025-12-29;Sudeste;SP;Ana Souza;Loja Física;Eletrodomésticos;Micro-ondas 30L;3;749.0;0.05;520.0
+PED-01487;2025-12-29;Sul;PR;Diego Rocha;Loja Física;Eletrônicos;Fone Bluetooth;4;299.0;0.0;140.0
+PED-01488;2025-12-30;Norte;AM;Isabela Costa;E-commerce;Móveis;Cadeira Ergonômica;1;1290.0;0.05;760.0
+PED-01489;2025-12-30;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;Smartphone X;2;3299.0;0.1;2350.0
+PED-01490;2025-12-30;Sudeste;ES;Bruno Lima;E-commerce;Eletrônicos;Fone Bluetooth;8;299.0;0.0;140.0
+PED-01491;2025-12-30;Nordeste;PE;Gabriela Nunes;E-commerce;Eletrodomésticos;Geladeira Frost Free;1;4199.0;0.15;3150.0
+PED-01492;2025-12-30;Sudeste;RJ;Ana Souza;E-commerce;Informática;Notebook Pro 14;2;5899.0;0.0;4300.0
+PED-01493;2025-12-30;Nordeste;CE;Gabriela Nunes;Loja Física;Eletrônicos;Fone Bluetooth;8;299.0;0.1;140.0
+PED-01494;2025-12-31;Nordeste;PE;Felipe Araújo;E-commerce;Eletrônicos;Fone Bluetooth;2;299.0;0.0;140.0
+PED-01495;2025-12-31;Sudeste;RJ;Bruno Lima;E-commerce;Móveis;Mesa de Escritório;2;899.0;0.05;540.0
+PED-01496;2025-12-31;Sudeste;RJ;Bruno Lima;Loja Física;Móveis;Estante Modular;1;649.0;0.15;380.0
+PED-01497;2025-12-31;Nordeste;MA;Gabriela Nunes;E-commerce;Informática;"Monitor 27""";2;1499.0;0.05;980.0
+PED-01498;2025-12-31;Sul;RS;Elisa Prado;E-commerce;Informática;Teclado Mecânico;6;389.0;0.0;210.0
+PED-01499;2025-12-31;Nordeste;MA;Felipe Araújo;E-commerce;Acessórios;Mouse sem Fio;5;149.0;0.0;62.0
+PED-01500;2025-12-31;Sudeste;SP;Carla Mendes;Televendas;Eletrônicos;Smartphone X;3;3299.0;0.05;2350.0
